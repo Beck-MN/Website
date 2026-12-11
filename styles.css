@@ -21,6 +21,8 @@
 
   /* Layout & typography */
   --max: 1180px;
+  --rail: 14rem;
+  --rail-gap: clamp(1rem, 5vw, 4rem);
   --measure: 65ch;
   --radius-sm: 2px;
   --radius-md: 4px;
@@ -34,7 +36,9 @@
 }
 
 html {
+  color-scheme: dark;
   scroll-behavior: smooth;
+  scrollbar-color: var(--border-control) var(--bg);
 }
 
 body {
@@ -83,6 +87,14 @@ a {
   text-underline-offset: 0.18em;
 }
 
+a,
+button {
+  transition:
+    color 0.2s ease,
+    border-color 0.2s ease,
+    background 0.2s ease;
+}
+
 a:hover {
   color: var(--accent);
 }
@@ -105,6 +117,11 @@ p,
 ul,
 figure {
   margin: 0;
+}
+
+p,
+li {
+  text-wrap: pretty;
 }
 
 p + p {
@@ -377,10 +394,10 @@ h4 {
   font-weight: 700;
   letter-spacing: -0.04em;
   line-height: 1.1;
+  text-wrap: balance;
 }
 
 h1 {
-  max-width: 18ch;
   font-size: clamp(2.25rem, 5vw, 3.8rem);
 }
 
@@ -427,10 +444,12 @@ h3 {
   font-weight: 700;
   text-decoration: none;
   letter-spacing: 0.01em;
-  transition:
-    background 0.2s ease,
-    border-color 0.2s ease,
-    color 0.2s ease;
+}
+
+.button:active,
+.menu-toggle:active,
+.lightbox-close:active {
+  transform: translateY(1px);
 }
 
 .button svg {
@@ -456,9 +475,9 @@ h3 {
 
 .section-heading {
   display: grid;
-  grid-template-columns: minmax(10rem, 0.35fr) minmax(0, 1fr);
-  gap: clamp(1rem, 5vw, 4rem);
-  align-items: start;
+  grid-template-columns: var(--rail) minmax(0, 1fr);
+  gap: var(--rail-gap);
+  align-items: baseline;
   margin-bottom: clamp(1.5rem, 3vw, 2.5rem);
 }
 
@@ -482,10 +501,6 @@ h3 {
   font-weight: 400;
   white-space: nowrap;
   cursor: pointer;
-  transition:
-    color 0.2s ease,
-    background 0.2s ease,
-    border-color 0.2s ease;
 }
 
 .experience-tab:hover {
@@ -501,8 +516,9 @@ h3 {
 
 .timeline-item {
   display: grid;
-  grid-template-columns: 14rem minmax(0, 1fr);
-  gap: clamp(1rem, 5vw, 4rem);
+  grid-template-columns: var(--rail) minmax(0, 1fr);
+  gap: var(--rail-gap);
+  align-items: baseline;
   padding: var(--space-6) 0;
   border-top: 1px solid var(--line);
 }
@@ -536,8 +552,9 @@ h3 {
 /* Projects */
 .project {
   display: grid;
-  grid-template-columns: 4.5rem minmax(0, 1fr);
-  gap: clamp(1rem, 4vw, 3rem);
+  grid-template-columns: var(--rail) minmax(0, 1fr);
+  gap: var(--rail-gap);
+  align-items: baseline;
   padding: clamp(1.5rem, 4vw, 3rem) 0;
   border-top: 1px solid var(--line);
 }
@@ -681,20 +698,6 @@ figcaption {
   }
 }
 
-@media (min-width: 981px) {
-  .project-featured .project-content {
-    grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr);
-    gap: clamp(2rem, 4vw, 4rem);
-    align-items: start;
-  }
-
-  .project-featured .project-media {
-    grid-template-columns: 1fr;
-    align-content: start;
-    margin-top: 0;
-  }
-}
-
 /* Skills */
 .skills-grid {
   display: grid;
@@ -726,9 +729,9 @@ figcaption {
 /* Education */
 .education-layout {
   display: grid;
-  grid-template-columns: 0.8fr 1.4fr;
-  gap: clamp(1.5rem, 5vw, 4.5rem);
-  align-items: start;
+  grid-template-columns: var(--rail) minmax(0, 1fr);
+  gap: var(--rail-gap);
+  align-items: baseline;
 }
 
 .education-degree {
@@ -777,9 +780,6 @@ figcaption {
   background: var(--bg);
   overflow-wrap: anywhere;
   text-decoration: none;
-  transition:
-    color 0.2s ease,
-    background 0.2s ease;
 }
 
 .contact-grid a:hover {
@@ -923,7 +923,8 @@ figcaption {
     max-width: none;
   }
 
-  .timeline-item {
+  .timeline-item,
+  .project {
     grid-template-columns: 1fr;
     gap: var(--space-2);
   }
@@ -964,19 +965,21 @@ figcaption {
   }
 
   h1 {
-    font-size: clamp(1.95rem, 8vw, 2.9rem);
+    font-size: clamp(1.75rem, 8vw, 2.9rem);
   }
 
   h2 {
     font-size: clamp(1.55rem, 6.5vw, 2.3rem);
   }
 
-  .project,
   .project-media,
   .skills-grid,
-  .photo-grid,
   .contact-grid {
     grid-template-columns: 1fr;
+  }
+
+  .project-links {
+    gap: 0;
   }
 
   .hero-actions,
