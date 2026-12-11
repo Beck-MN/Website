@@ -148,15 +148,21 @@
         <h2 id="experience-title">Software, audio, and live production<span class="punct">.//</span></h2>
       </div>
 
-      <h3 class="timeline-group-title">Software Engineering</h3>
-      <div class="timeline">
+      <div class="experience-tabs" role="tablist" aria-label="Experience categories">
+        <button class="experience-tab" type="button" role="tab" id="tab-swe" aria-selected="true"
+          aria-controls="panel-swe">Software Engineering</button>
+        <button class="experience-tab" type="button" role="tab" id="tab-audio" aria-selected="false"
+          aria-controls="panel-audio" tabindex="-1">Audio &amp; Live</button>
+      </div>
+
+      <div class="timeline" id="panel-swe" role="tabpanel" aria-labelledby="tab-swe" tabindex="0">
         <article class="timeline-item">
           <div class="timeline-date">Sep 2026 &ndash; Present</div>
           <div>
-            <h4>
+            <h3>
               Software Engineer @
               <a href="https://getcluster.ai" target="_blank" rel="noopener">Cluster Software</a>
-            </h4>
+            </h3>
             <p class="role">Software Engineer (Dec 2026 &ndash; Present) &middot; Software Engineer Intern (Sep &ndash;
               Dec 2026) &middot; New York, NY (Remote)</p>
             <ul>
@@ -174,7 +180,7 @@
         <article class="timeline-item">
           <div class="timeline-date">Jun 2025 &ndash; Aug 2025</div>
           <div>
-            <h4>Software Engineer Intern @ refine.</h4>
+            <h3>Software Engineer Intern @ refine.</h3>
             <p class="role">Refine Technology, Inc. &middot; New York, NY (Remote)</p>
             <ul>
               <li>Built backend services and internal APIs in Go, PostgreSQL, and gRPC for an AI-powered search
@@ -189,12 +195,11 @@
         </article>
       </div>
 
-      <h3 class="timeline-group-title">Audio, Broadcast &amp; Live Operations</h3>
-      <div class="timeline">
+      <div class="timeline" id="panel-audio" role="tabpanel" aria-labelledby="tab-audio" tabindex="0" hidden>
         <article class="timeline-item">
           <div class="timeline-date">Aug 2026 &ndash; Present</div>
           <div>
-            <h4>Audio Visual Technician @ Mount Olivet Lutheran Church</h4>
+            <h3>Audio Visual Technician @ Mount Olivet Lutheran Church</h3>
             <p class="role">Minneapolis, MN</p>
             <ul>
               <li>Mix live audio for vocals, instruments, and speakers across weekly services, weddings, and ceremonies,
@@ -208,7 +213,7 @@
         <article class="timeline-item">
           <div class="timeline-date">May 2026 &ndash; Present</div>
           <div>
-            <h4>Event Operations Staff @ First Avenue &amp; 7th St Entry</h4>
+            <h3>Event Operations Staff @ First Avenue &amp; 7th St Entry</h3>
             <p class="role">Minneapolis, MN</p>
             <ul>
               <li>Support live concert operations across First Avenue Mainroom, 7th St. Entry, Turf Club, Fine Line,
@@ -222,10 +227,10 @@
         <article class="timeline-item">
           <div class="timeline-date">May 2024 &ndash; Aug 2026</div>
           <div>
-            <h4>
+            <h3>
               Music Director, Audio Engineer &amp; Host @
               <a href="https://kvsc.org" target="_blank" rel="noopener">KVSC 88.1 FM</a>
-            </h4>
+            </h3>
             <p class="role">Your Sound Alternative &middot; St. Cloud, MN</p>
             <ul>
               <li><strong>Music Director (May 2024 &ndash; Aug 2026):</strong> Reviewed incoming releases, coordinated
@@ -251,7 +256,7 @@
         <article class="timeline-item">
           <div class="timeline-date">Oct 2024 &ndash; Feb 2026</div>
           <div>
-            <h4>Video Production Assistant @ St. Cloud State University</h4>
+            <h3>Video Production Assistant @ St. Cloud State University</h3>
             <p class="role">Herb Brooks National Hockey Center &middot; St. Cloud, MN</p>
             <ul>
               <li>Operated replay and robotic camera systems and produced game melts for live streams and broadcasts of
@@ -702,6 +707,36 @@
     lightbox?.querySelector('.lightbox-close')?.addEventListener('click', () => lightbox.close());
     lightbox?.addEventListener('click', (e) => {
       if (e.target === lightbox) lightbox.close();
+    });
+
+    const expTabs = [...document.querySelectorAll('.experience-tab')];
+    const activateTab = (tab, moveFocus = false) => {
+      expTabs.forEach((btn) => {
+        const active = btn === tab;
+        btn.setAttribute('aria-selected', String(active));
+        btn.tabIndex = active ? 0 : -1;
+        const panel = document.getElementById(btn.getAttribute('aria-controls'));
+        if (panel) panel.hidden = !active;
+      });
+      if (moveFocus) tab.focus();
+    };
+    expTabs.forEach((tab, i) => {
+      tab.addEventListener('click', () => activateTab(tab));
+      tab.addEventListener('keydown', (e) => {
+        if (e.key === 'ArrowRight') {
+          e.preventDefault();
+          activateTab(expTabs[(i + 1) % expTabs.length], true);
+        } else if (e.key === 'ArrowLeft') {
+          e.preventDefault();
+          activateTab(expTabs[(i - 1 + expTabs.length) % expTabs.length], true);
+        } else if (e.key === 'Home') {
+          e.preventDefault();
+          activateTab(expTabs[0], true);
+        } else if (e.key === 'End') {
+          e.preventDefault();
+          activateTab(expTabs[expTabs.length - 1], true);
+        }
+      });
     });
   </script>
 </body>

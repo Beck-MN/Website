@@ -89,7 +89,8 @@ a:hover {
 
 a:focus-visible,
 button:focus-visible,
-summary:focus-visible {
+summary:focus-visible,
+[role="tabpanel"]:focus-visible {
   outline: 2px solid var(--accent);
   outline-offset: 3px;
 }
@@ -232,7 +233,7 @@ strong {
 .eyebrow,
 .intro-label,
 .section-kicker,
-.timeline-group-title,
+.experience-tab,
 .project-index,
 .project-meta,
 .timeline-date,
@@ -312,8 +313,7 @@ main,
 
 .eyebrow,
 .section-kicker,
-.project-index,
-.timeline-group-title {
+.project-index {
   color: var(--accent);
   font-size: 0.78rem;
   letter-spacing: 0.08em;
@@ -462,15 +462,41 @@ h3 {
   margin-bottom: clamp(1.5rem, 3vw, 2.5rem);
 }
 
-/* Experience timeline */
-.timeline-group-title {
-  margin: var(--space-6) 0 var(--space-3);
-  font-size: 0.78rem;
-  letter-spacing: 0.08em;
+/* Experience tabs & timeline */
+.experience-tabs {
+  display: flex;
+  flex-wrap: nowrap;
+  gap: var(--space-2);
+  border-bottom: 1px solid var(--line);
 }
 
-.timeline-group-title:first-of-type {
-  margin-top: 0;
+.experience-tab {
+  min-height: 2.75rem;
+  padding: var(--space-3) var(--space-4);
+  border: 0;
+  border-bottom: 2px solid transparent;
+  border-radius: var(--radius-sm) var(--radius-sm) 0 0;
+  background: transparent;
+  color: var(--muted);
+  font-size: 0.84rem;
+  font-weight: 400;
+  white-space: nowrap;
+  cursor: pointer;
+  transition:
+    color 0.2s ease,
+    background 0.2s ease,
+    border-color 0.2s ease;
+}
+
+.experience-tab:hover {
+  color: var(--paper);
+}
+
+.experience-tab[aria-selected="true"] {
+  color: var(--accent);
+  font-weight: 700;
+  border-bottom-color: var(--accent);
+  background: var(--accent-soft);
 }
 
 .timeline-item {
@@ -481,7 +507,11 @@ h3 {
   border-top: 1px solid var(--line);
 }
 
-.timeline-item h4 {
+.timeline-item:first-child {
+  border-top: 0;
+}
+
+.timeline-item h3 {
   font-size: clamp(1.2rem, 2.2vw, 1.7rem);
   letter-spacing: -0.03em;
 }
@@ -958,5 +988,10 @@ figcaption {
   .button,
   .project-links a {
     width: 100%;
+  }
+
+  .experience-tab {
+    padding: var(--space-2) var(--space-3);
+    font-size: 0.78rem;
   }
 }
