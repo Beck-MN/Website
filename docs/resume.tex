@@ -1,0 +1,153 @@
+\documentclass[letterpaper,10pt]{article}
+
+\usepackage[top=0.38in, bottom=0.38in, left=0.45in, right=0.45in]{geometry}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+
+\pagestyle{empty}
+\raggedbottom
+\raggedright
+
+% Classic small-caps section headers with crisp hairline rule
+\titleformat{\section}{
+  \vspace{-6pt}\scshape\raggedright\large
+}{}{0em}{}[\titlerule \vspace{-3pt}]
+
+% Entry helpers
+\newcommand{\resumeSubheading}[4]{
+  \par\vspace{3pt}
+  \noindent\textbf{#1} \hfill #2 \\
+  \textit{\small #3} \hfill \textit{\small #4}\par
+  \vspace{0.5pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+  \par\vspace{2.5pt}
+  \noindent #1 \hfill \textit{\small #2}\par
+  \vspace{0.5pt}
+}
+
+\newenvironment{resumeBullets}{
+  \begin{itemize}[leftmargin=0.16in, label=$\bullet$, itemsep=1pt, topsep=1pt, parsep=0pt]
+    \small
+}{
+  \end{itemize}
+  \vspace{-3pt}
+}
+
+\begin{document}
+
+% Header
+\begin{center}
+  {\LARGE \textbf{Charles Beck Christensen}} \\[3pt]
+  \small
+  Minneapolis, MN \textbar{}
+  \href{mailto:beck.christensen@gmail.com}{beck.christensen@gmail.com} \textbar{}
+  \href{https://beckchristensen.dev}{beckchristensen.dev} \textbar{}
+  \href{https://github.com/Beck-MN}{github.com/Beck-MN} \textbar{}
+  \href{https://www.linkedin.com/in/charles-beck-christensen/}{linkedin.com/in/charles-beck-christensen}
+\end{center}
+\vspace{-8pt}
+
+% Experience
+\section{Experience}
+
+\resumeSubheading
+  {Cluster Software}{New York, NY (Remote)}
+  {Software Engineer (Dec 2026 -- Present) $\cdot$ Software Engineer Intern (Sep -- Dec 2026)}{Sep 2026 -- Present}
+\begin{resumeBullets}
+  \item Converted from intern to full-time Software Engineer at an a16z-backed startup building next-gen sales automation tools.
+  \item Build and maintain integrations connecting AI agents to 50+ GTM data sources (LinkedIn, Apollo, Crunchbase, HubSpot, etc.) for automated prospecting, enrichment, and outreach.
+  \item Engineer core backend infrastructure supporting agent orchestration and third-party data workflows.
+\end{resumeBullets}
+
+\resumeSubheading
+  {refine. (Refine Technology, Inc.)}{New York, NY (Remote)}
+  {Software Engineer Intern}{Jun 2025 -- Aug 2025}
+\begin{resumeBullets}
+  \item Built backend services and internal APIs in Go, PostgreSQL, and gRPC for an AI-powered search platform.
+  \item Developed frontend components with React and TailwindCSS, shipping production features across agile sprints and code reviews.
+  \item Built and deployed an internal developer tool for LLM workflows; worked across CI/CD, cloud infra, QA, and API docs.
+\end{resumeBullets}
+
+\resumeSubheading
+  {Mount Olivet Lutheran Church}{Minneapolis, MN}
+  {Audio Visual Technician}{Aug 2026 -- Present}
+\begin{resumeBullets}
+  \item Mix live audio for vocals, instruments, and speakers across weekly services, weddings, and ceremonies.
+  \item Produce and direct multi-camera livestreams in real time, managing camera switching, graphics, and stream stability.
+\end{resumeBullets}
+
+\resumeSubheading
+  {First Avenue \& 7th St Entry}{Minneapolis, MN}
+  {Event Operations Staff}{May 2026 -- Present}
+\begin{resumeBullets}
+  \item Support live concert operations across First Avenue Mainroom, 7th St.\ Entry, Turf Club, Fine Line, Palace Theatre, and Fitzgerald Theater in a unionized live music environment.
+\end{resumeBullets}
+
+\resumeSubheading
+  {KVSC 88.1 FM --- Your Sound Alternative}{St. Cloud, MN}
+  {Music Director, Audio Engineer \& On-Air Host}{May 2024 -- Aug 2026}
+\begin{resumeBullets}
+  \item Managed daily station rotation and KVEX 97.5 FM (HD2) programming, coordinated with record labels, delegated department tasks, and maintained catalog metadata in MusicMaster.
+  \item Lead sound engineer for Monday Night Live; mixed and mastered live studio recordings in Pro Tools for Bandcamp CD releases, operated the on-air board, and ran live sound for concerts and remote broadcasts.
+  \item Created and hosted The Moshpit, produced Crispy Critics, and hosted Indie Brunch and specialty shows.
+\end{resumeBullets}
+
+\resumeSubheading
+  {St. Cloud State University --- Herb Brooks National Hockey Center}{St. Cloud, MN}
+  {Video Production Assistant}{Oct 2024 -- Feb 2026}
+\begin{resumeBullets}
+  \item Operated replay and robotic camera systems and produced game melts for live broadcasts of SCSU hockey.
+\end{resumeBullets}
+
+% Projects
+\section{Projects}
+
+\resumeProjectHeading
+  {\textbf{PEAK Health Nepal Platform (Senior Project)}, \href{https://peakhealthnepal.org}{peakhealthnepal.org} \textbar{} \textit{\small React, PostgreSQL, Node.js}}
+  {2025 -- 2026}
+\begin{resumeBullets}
+  \item Full-stack platform for an ICU unit in Nepal supporting fundraising, nurse medical education, and staff administration with content and donation management tools.
+\end{resumeBullets}
+
+\resumeProjectHeading
+  {\textbf{Long Distance Thought Journal} \textbar{} \textit{\small React, Node.js, MongoDB, Netlify, Render}}
+  {Summer 2025}
+\begin{resumeBullets}
+  \item Daily thought and mood portal for long-distance couples backed by MongoDB Atlas, deployed across Netlify and Render.
+\end{resumeBullets}
+
+\resumeProjectHeading
+  {\textbf{Minecraft Farlands Speedrun Tracker}, \href{https://farlands.cc}{farlands.cc} \textbar{} \textit{\small PHP, MySQL}}
+  {Fall 2024}
+\begin{resumeBullets}
+  \item Contributed relational schema design and progress-tracking leaderboard features for Minecraft Farlands speedruns.
+\end{resumeBullets}
+
+\resumeProjectHeading
+  {\textbf{KVSC Spotify Playlist Generator} \textbar{} \textit{\small Python, Streamlit, Spotify API}}
+  {Summer 2024}
+\begin{resumeBullets}
+  \item Scrapes the weekly KVSC Top 30 chart to generate Spotify playlists via API alongside an audio-feature correlation matrix.
+\end{resumeBullets}
+
+% Education
+\section{Education}
+
+\resumeSubheading
+  {St. Cloud State University}{St. Cloud, MN}
+  {B.S.E. in Software Engineering}{Graduated 2026}
+\noindent{\small Coursework: Data Structures, Operating Systems, Database Systems, Software Design, Software Quality, Software Reverse Engineering, HCI. Prior coursework: Iowa State University (2021--2022).}\par
+
+% Skills
+\section{Skills}
+\vspace{3pt}
+\small
+\noindent\textbf{Languages:} Go, TypeScript, Python, JavaScript, SQL, C++, Java, HTML, CSS \\[1.5pt]
+\textbf{Backend \& Data:} Node.js, Express, FastAPI, gRPC, PostgreSQL, MongoDB, Redis, ClickHouse, Qdrant, Prisma, Pandas, NumPy \\[1.5pt]
+\textbf{Frontend \& Infra:} React, Next.js, TailwindCSS, Material-UI, Docker, Kubernetes, Git, GitLab CI/CD, Vercel, Netlify, Linear \\[1.5pt]
+\textbf{Audio \& Spoken:} Pro Tools, Adobe Audition, Premiere Pro, MusicMaster \textbar{} English \& French (bilingual)
+
+\end{document}
