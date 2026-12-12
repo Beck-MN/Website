@@ -78,17 +78,21 @@
   --xp-card-link: #215dc6;
   --xp-card-link-hover: #428eff;
 
-  /* Old-Website Document Canvas (homage to beckchristensen.dev #151312 + #d67fd6) */
-  --doc-bg: #151312;
-  --doc-surface: #1e1a1b;
-  --doc-surface-2: #252023;
-  --doc-paper: #faf7f3;
-  --doc-muted: #bdb3ad;
-  --doc-line: rgba(250, 247, 243, 0.16);
-  --doc-accent: #d67fd6;
-  --doc-accent-2: #4cc9c0;
-  --doc-gold: #ffd166;
-  --doc-link: #f1a8f1;
+  /* Retro Web Document Canvas (Warm Paper × XP Cobalt × 80s Teal & Amber) */
+  --doc-bg: #faf8f2;
+  --doc-surface: #f1f6fc;
+  --doc-surface-2: #e5eef9;
+  --doc-paper: #161d2b;
+  --doc-muted: #495872;
+  --doc-line: #9ab3d5;
+  --doc-accent: #0b5ce6;
+  --doc-accent-2: #007b7a;
+  --doc-gold: #c96200;
+  --doc-link: #0041b8;
+  --doc-card-shadow: 0 3px 10px rgba(15, 48, 105, 0.14);
+  --marquee-bg: #0c2c6b;
+  --marquee-text: #ffe478;
+  --marquee-border: #f59b23;
 
   /* Wallpaper: Bliss Minimal (Default) */
   --wall-bliss-opacity: 1;
@@ -113,34 +117,63 @@
   --taskbar-h: 36px;
 }
 
-/* Theme 2: Bliss Minimal Daylight (Light Web 1.0 Canvas) */
+/* Theme 2: 1984 Beige & Teal (Warm Vintage Hardware Palette) */
 html[data-theme="luna"] {
   --wall-bliss-opacity: 1;
   --wall-synth-opacity: 0;
-
-  /* Classic crisp retro web paper inside IE6 for dramatic contrast! */
-  --doc-bg: #fdfcf7;
-  --doc-surface: #f2efe5;
-  --doc-surface-2: #e7e2d3;
-  --doc-paper: #17161a;
-  --doc-muted: #4b4754;
-  --doc-line: rgba(23, 22, 26, 0.18);
-  --doc-accent: #9b269b;
-  --doc-accent-2: #006e75;
-  --doc-gold: #a66200;
-  --doc-link: #0033cc;
+  --doc-bg: #f3eee1;
+  --doc-surface: #fbf8f0;
+  --doc-surface-2: #e8e0cd;
+  --doc-paper: #1f2421;
+  --doc-muted: #525951;
+  --doc-line: #b8ae96;
+  --doc-accent: #006f6b;
+  --doc-accent-2: #c95a14;
+  --doc-gold: #9a4b00;
+  --doc-link: #005c5c;
+  --marquee-bg: #173b3a;
+  --marquee-text: #f9d976;
+  --marquee-border: #d96b1f;
 }
 
-/* Theme 3: Bliss '84 Sunset (80s Outrun Grid + Hills) */
+/* Theme 3: Bliss '84 Sunset (80s Outrun Grid + Dark Obsidian/Orchid Canvas) */
 html[data-theme="bliss84"] {
   --wall-bliss-opacity: 0;
   --wall-synth-opacity: 1;
+  --doc-bg: #151312;
+  --doc-surface: #1e1a1b;
+  --doc-surface-2: #252023;
+  --doc-paper: #faf7f3;
+  --doc-muted: #bdb3ad;
+  --doc-line: rgba(250, 247, 243, 0.16);
+  --doc-accent: #d67fd6;
+  --doc-accent-2: #4cc9c0;
+  --doc-gold: #ffd166;
+  --doc-link: #f1a8f1;
+  --doc-card-shadow: 5px 5px 0 rgba(0, 0, 0, 0.38);
+  --marquee-bg: #0d0b12;
+  --marquee-text: #4cc9c0;
+  --marquee-border: #d67fd6;
 }
 
 /* Theme 4: CRT Night Shift ('86) — Pure 80s Obsidian & Neon */
 html[data-theme="crt86"] {
   --wall-bliss-opacity: 0;
   --wall-synth-opacity: 1;
+  --doc-bg: #151312;
+  --doc-surface: #1e1a1b;
+  --doc-surface-2: #252023;
+  --doc-paper: #faf7f3;
+  --doc-muted: #bdb3ad;
+  --doc-line: rgba(250, 247, 243, 0.16);
+  --doc-accent: #d67fd6;
+  --doc-accent-2: #4cc9c0;
+  --doc-gold: #ffd166;
+  --doc-link: #f1a8f1;
+  --doc-card-shadow: 5px 5px 0 rgba(0, 0, 0, 0.42);
+  --marquee-bg: #0d0b12;
+  --marquee-text: #4cc9c0;
+  --marquee-border: #d67fd6;
   --xp-chrome: #232028;
   --xp-chrome-dark: #17151b;
   --xp-chrome-border: #d67fd6;
@@ -202,7 +235,7 @@ body {
 
 ::selection {
   background: var(--doc-accent);
-  color: #151312;
+  color: #ffffff;
 }
 
 img {
@@ -637,8 +670,8 @@ html[data-theme="crt86"] .ie-statusbar {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  background: #0d1633;
-  color: #d67fd6;
+  background: #0c2c6b;
+  color: #ffe066;
   border: 1px inset #7f9db9;
   border-radius: 2px;
 }
@@ -743,7 +776,7 @@ html[data-theme="crt86"] .ie-address-label {
 }
 
 .ie-address-favicon {
-  color: #9b269b;
+  color: #0b5ce6;
   flex-shrink: 0;
 }
 
@@ -774,10 +807,10 @@ html[data-theme="crt86"] .ie-address-label {
 
 /* Old-Web Marquee Bar */
 .retro-marquee {
-  background: #0d0b12;
-  border-top: 1px solid #352b42;
-  border-bottom: 2px solid #d67fd6;
-  color: #4cc9c0;
+  background: var(--marquee-bg);
+  border-top: 1px solid rgba(255, 255, 255, 0.22);
+  border-bottom: 2px solid var(--marquee-border);
+  color: var(--marquee-text);
   font-family: var(--font-mono);
   font-weight: 700;
   font-size: 11px;
@@ -1084,12 +1117,12 @@ html[data-theme="crt86"] .xp-nav-list a.is-current {
 }
 
 .winamp-links a {
-  color: #f0a8f0;
+  color: #7dff8b;
   text-decoration: none;
 }
 
 .winamp-links a:hover {
-  color: #4cc9c0;
+  color: #ffe066;
   text-decoration: underline;
 }
 
@@ -1206,9 +1239,9 @@ html[data-theme="crt86"] .xp-quick-links a {
 }
 
 .b-beck {
-  background: linear-gradient(135deg, #151312 0%, #3d1d3d 100%);
-  color: #f0a8f0;
-  border-color: #d67fd6;
+  background: linear-gradient(135deg, #0b5ce6 0%, #167a42 100%);
+  color: #ffffff;
+  border-color: #8cc2ff;
 }
 .b-xp {
   background: linear-gradient(180deg, #2a7bf2 0%, #0b53d6 55%, #2b9c23 55%, #1c7816 100%);
@@ -1219,7 +1252,7 @@ html[data-theme="crt86"] .xp-quick-links a {
   color: #ffd166;
 }
 .b-80s {
-  background: linear-gradient(135deg, #1d0c3d 0%, #9b2286 60%, #00a8b5 100%);
+  background: linear-gradient(135deg, #007a78 0%, #e06c1f 100%);
   color: #fff;
 }
 .b-stack {
@@ -1241,7 +1274,7 @@ html[data-theme="crt86"] .xp-quick-links a {
 
 /* ---------- Main Old-Web Document Canvas ---------- */
 .oldweb-page {
-  background: var(--doc-bg);
+  background-color: var(--doc-bg);
   color: var(--doc-paper);
   font-family: var(--font-serif);
   font-size: 16.5px;
@@ -1249,8 +1282,19 @@ html[data-theme="crt86"] .xp-quick-links a {
   padding: clamp(20px, 3vw, 38px) clamp(18px, 3.5vw, 44px) 32px;
   min-width: 0;
   background-image:
+    linear-gradient(to right, rgba(11, 92, 230, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(11, 92, 230, 0.045) 1px, transparent 1px),
+    radial-gradient(circle at 92% 4%, rgba(61, 166, 78, 0.09), transparent 36%),
+    radial-gradient(circle at 8% 36%, rgba(11, 92, 230, 0.07), transparent 34%);
+  background-size: 28px 28px, 28px 28px, 100% 100%, 100% 100%;
+}
+
+html[data-theme="bliss84"] .oldweb-page,
+html[data-theme="crt86"] .oldweb-page {
+  background-image:
     radial-gradient(circle at 92% 4%, rgba(214, 127, 214, 0.11), transparent 36%),
     radial-gradient(circle at 8% 36%, rgba(76, 201, 192, 0.08), transparent 32%);
+  background-size: 100% 100%;
 }
 
 .oldweb-page a {
@@ -1276,15 +1320,16 @@ html[data-theme="crt86"] .xp-quick-links a {
 
 .retro-hr {
   border: 0;
-  height: 4px;
+  height: 3px;
   margin: 34px 0;
   background: linear-gradient(
     90deg,
     var(--doc-accent) 0%,
-    var(--doc-accent-2) 50%,
+    var(--doc-accent-2) 45%,
+    #45a843 75%,
     transparent 100%
   );
-  opacity: 0.7;
+  opacity: 0.78;
 }
 
 /* Hero Section */
@@ -1417,7 +1462,7 @@ html[data-theme="crt86"] .xp-quick-links a {
   border: 2px solid #003ca5;
   border-radius: 5px 5px 3px 3px;
   overflow: hidden;
-  box-shadow: 5px 5px 0 rgba(0, 0, 0, 0.45);
+  box-shadow: var(--doc-card-shadow);
 }
 
 .xp-photo-bar {
@@ -1527,8 +1572,8 @@ html[data-theme="crt86"] .xp-photo-cap {
 .xp-tab[aria-selected="true"] {
   background: var(--doc-surface);
   color: var(--doc-paper);
-  border-color: var(--doc-accent);
-  border-top: 3px solid var(--doc-accent);
+  border-color: var(--doc-line);
+  border-top: 3px solid #f59b23;
   padding-bottom: 8px;
 }
 
@@ -1539,10 +1584,10 @@ html[data-theme="crt86"] .xp-photo-cap {
 
 .xp-tabpanel {
   background: var(--doc-surface);
-  border: 1px solid var(--doc-accent);
+  border: 1px solid var(--doc-line);
   border-radius: 0 4px 4px 4px;
   padding: 20px;
-  box-shadow: 5px 5px 0 rgba(0, 0, 0, 0.35);
+  box-shadow: var(--doc-card-shadow);
 }
 
 .exp-entry {
@@ -1592,13 +1637,16 @@ html[data-theme="crt86"] .xp-photo-cap {
 }
 
 .exp-badge-live {
-  border-color: #32d95c;
-  color: #32d95c;
+  border-color: #1c852e;
+  color: #156b24;
+  background: #e5f6e8;
 }
 
-html[data-theme="luna"] .exp-badge-live {
-  border-color: #167a2e;
-  color: #167a2e;
+html[data-theme="bliss84"] .exp-badge-live,
+html[data-theme="crt86"] .exp-badge-live {
+  border-color: #32d95c;
+  color: #32d95c;
+  background: var(--doc-surface-2);
 }
 
 .exp-body h3 {
@@ -1633,11 +1681,11 @@ html[data-theme="luna"] .exp-badge-live {
   border: 2px solid var(--doc-line);
   border-radius: 5px 5px 3px 3px;
   overflow: hidden;
-  box-shadow: 5px 5px 0 rgba(0, 0, 0, 0.38);
+  box-shadow: var(--doc-card-shadow);
 }
 
 .project-card-audio {
-  border-color: var(--doc-accent);
+  border-color: var(--doc-accent-2);
 }
 
 .project-card-bar {
@@ -1654,7 +1702,7 @@ html[data-theme="luna"] .exp-badge-live {
 }
 
 .project-card-audio .project-card-bar {
-  background: linear-gradient(90deg, #7a1f7a 0%, #3a1f7a 60%, #166a73 100%);
+  background: linear-gradient(90deg, #0d6e6e 0%, #1c8556 58%, #2e9e42 100%);
 }
 
 .project-card-body {
@@ -1737,7 +1785,7 @@ html[data-theme="luna"] .exp-badge-live {
   background: var(--doc-surface);
   border: 1px solid var(--doc-line);
   border-radius: 4px;
-  box-shadow: 4px 4px 0 rgba(0, 0, 0, 0.25);
+  box-shadow: var(--doc-card-shadow);
 }
 
 .xp-groupbox legend {
@@ -1784,7 +1832,7 @@ html[data-theme="luna"] .exp-badge-live {
   border: 2px solid #4a6ca8;
   border-radius: 5px 5px 3px 3px;
   overflow: hidden;
-  box-shadow: 5px 5px 0 rgba(0, 0, 0, 0.35);
+  box-shadow: var(--doc-card-shadow);
 }
 
 .notepad-bar {
@@ -1851,7 +1899,7 @@ html[data-theme="luna"] .exp-badge-live {
   font-family: var(--font-mono);
   font-size: 13px;
   text-decoration: none !important;
-  box-shadow: 3px 3px 0 rgba(0, 0, 0, 0.28);
+  box-shadow: var(--doc-card-shadow);
   transition: border-color 0.15s ease, transform 0.15s ease;
   overflow-wrap: anywhere;
 }
@@ -2282,7 +2330,7 @@ html[data-theme="crt86"] .crt-preview-screen {
 .winver-banner {
   padding: 14px 16px;
   border-radius: 4px;
-  background: linear-gradient(120deg, #0b53d6 0%, #5a2299 58%, #d67fd6 100%);
+  background: linear-gradient(120deg, #0b53d6 0%, #1a83c7 55%, #2e9e42 100%);
   color: #ffffff;
 }
 

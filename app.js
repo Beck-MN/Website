@@ -55,7 +55,7 @@
       r.checked = r.value === valid;
     });
     try {
-      localStorage.setItem("beck-xp-theme-v2", valid);
+      localStorage.setItem("beck-xp-theme-v3", valid);
     } catch {}
     setStatus(`Theme switched to ${valid.toUpperCase()}`);
   };
@@ -79,7 +79,7 @@
   };
 
   try {
-    const savedTheme = localStorage.getItem("beck-xp-theme-v2");
+    const savedTheme = localStorage.getItem("beck-xp-theme-v3");
     if (savedTheme) setTheme(savedTheme);
     if (localStorage.getItem("beck-xp-crt") === "1") setScanlines(true);
   } catch {}
