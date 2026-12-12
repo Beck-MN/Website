@@ -5,7 +5,7 @@
 
 (() => {
   const html = document.documentElement;
-  const THEMES = ["bliss84", "luna", "crt86"];
+  const THEMES = ["bliss", "luna", "bliss84", "crt86"];
   let sfxEnabled = true;
   let audioCtx = null;
 
@@ -49,13 +49,13 @@
   const trayTheme = document.getElementById("tray-theme");
 
   const setTheme = (theme) => {
-    const valid = THEMES.includes(theme) ? theme : "bliss84";
+    const valid = THEMES.includes(theme) ? theme : "bliss";
     html.dataset.theme = valid;
     themeRadios.forEach((r) => {
       r.checked = r.value === valid;
     });
     try {
-      localStorage.setItem("beck-xp-theme", valid);
+      localStorage.setItem("beck-xp-theme-v2", valid);
     } catch {}
     setStatus(`Theme switched to ${valid.toUpperCase()}`);
   };
@@ -79,7 +79,7 @@
   };
 
   try {
-    const savedTheme = localStorage.getItem("beck-xp-theme");
+    const savedTheme = localStorage.getItem("beck-xp-theme-v2");
     if (savedTheme) setTheme(savedTheme);
     if (localStorage.getItem("beck-xp-crt") === "1") setScanlines(true);
   } catch {}
@@ -113,7 +113,7 @@
 
   trayTheme?.addEventListener("click", () => {
     playClick();
-    const cur = THEMES.indexOf(html.dataset.theme || "bliss84");
+    const cur = THEMES.indexOf(html.dataset.theme || "bliss");
     setTheme(THEMES[(cur + 1) % THEMES.length]);
   });
 
@@ -641,7 +641,7 @@
         "  stack       - Languages, backend, infra, audio",
         "  kvsc        - KVSC 88.1 FM radio & audio info",
         "  byrne       - 1983 Talking Heads wisdom",
-        "  theme <id>  - Switch theme: bliss84 | luna | crt86",
+        "  theme <id>  - Switch theme: bliss | luna | bliss84 | crt86",
         "  scanlines   - Toggle CRT scanline overlay",
         "  winamp      - Start/stop 80s synth deck",
         "  clear       - Clear terminal screen",
@@ -685,7 +685,7 @@
         setTheme(arg);
         appendCmd(`Desktop theme set to: ${arg}`);
       } else {
-        appendCmd("Usage: theme bliss84 | theme luna | theme crt86");
+        appendCmd("Usage: theme bliss | theme luna | theme bliss84 | theme crt86");
       }
     } else if (cmd === "winamp") {
       if (isPlaying) {

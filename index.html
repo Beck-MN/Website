@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="bliss84">
+<html lang="en" data-theme="bliss">
 
 <head>
   <meta charset="UTF-8" />
@@ -20,14 +20,16 @@
   <link rel="preload" href="assets/fonts/space-mono-700-latin.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="preload" href="assets/fonts/vt323-400-latin.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="preload" href="assets/fonts/silkscreen-400-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="pics/bliss-minimal.webp" as="image" type="image/webp" />
   <link href="styles.css" rel="stylesheet" />
 </head>
 
 <body>
   <a class="skip-link" href="#main">Skip to portfolio content</a>
 
-  <!-- Ambient Bliss '84 / Luna / CRT '86 Wallpaper -->
+  <!-- Ambient Minimalist Bliss / Bliss '84 / CRT '86 Wallpaper -->
   <div class="desktop-wallpaper" aria-hidden="true">
+    <div class="wallpaper-bliss-img"></div>
     <div class="wallpaper-sky"></div>
     <div class="wallpaper-stars"></div>
     <div class="wallpaper-sun"></div>
@@ -1198,12 +1200,16 @@
           <legend>Desktop Theme</legend>
           <div class="theme-radio-list">
             <label class="theme-option">
-              <input type="radio" name="desktop-theme" value="bliss84" checked />
-              <span><strong>Bliss '84 (Default)</strong> &mdash; XP Luna Blue × 80s Sunset Grid × Old Site Orchid</span>
+              <input type="radio" name="desktop-theme" value="bliss" checked />
+              <span><strong>Bliss Minimal (Default)</strong> &mdash; Minimalist Grass Hills × XP Luna × Old Site Orchid</span>
             </label>
             <label class="theme-option">
               <input type="radio" name="desktop-theme" value="luna" />
-              <span><strong>Luna Daylight (2001)</strong> &mdash; Sunny XP Bliss Hills × Classic Cream Chrome</span>
+              <span><strong>Bliss Minimal Daylight</strong> &mdash; Minimalist Grass Hills × Classic Light Web 1.0</span>
+            </label>
+            <label class="theme-option">
+              <input type="radio" name="desktop-theme" value="bliss84" />
+              <span><strong>Bliss '84 Sunset</strong> &mdash; 80s Outrun Twilight Grid × XP Luna Blue</span>
             </label>
             <label class="theme-option">
               <input type="radio" name="desktop-theme" value="crt86" />
@@ -1393,7 +1399,7 @@
           <path d="M1 2.5A1.5 1.5 0 0 1 2.5 1h11A1.5 1.5 0 0 1 15 2.5v8a1.5 1.5 0 0 1-1.5 1.5H9.5v1.5h2.5V15H4v-1.5h2.5V12h-4A1.5 1.5 0 0 1 1 10.5v-8zm1.5 0v8h11v-8h-11z" />
         </svg>
       </button>
-      <button type="button" class="tray-btn" id="tray-theme" title="Cycle desktop theme (Bliss '84 / Luna / CRT '86)" aria-label="Cycle desktop theme">✦</button>
+      <button type="button" class="tray-btn" id="tray-theme" title="Cycle desktop theme (Bliss Minimal / Daylight / Bliss '84 / CRT '86)" aria-label="Cycle desktop theme">✦</button>
       <time class="tray-clock" id="tray-clock" aria-label="Current time">12:00 PM</time>
     </div>
   </nav>

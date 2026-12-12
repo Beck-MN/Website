@@ -90,7 +90,9 @@
   --doc-gold: #ffd166;
   --doc-link: #f1a8f1;
 
-  /* Wallpaper: Bliss '84 (Default) */
+  /* Wallpaper: Bliss Minimal (Default) */
+  --wall-bliss-opacity: 1;
+  --wall-synth-opacity: 0;
   --wall-sky: linear-gradient(
     180deg,
     #0b0d2c 0%,
@@ -111,22 +113,10 @@
   --taskbar-h: 36px;
 }
 
-/* Theme 2: Classic Windows XP Luna Daylight (2001) */
+/* Theme 2: Bliss Minimal Daylight (Light Web 1.0 Canvas) */
 html[data-theme="luna"] {
-  --wall-sky: linear-gradient(
-    180deg,
-    #1a6ee8 0%,
-    #4fa0f8 38%,
-    #8bc8ff 65%,
-    #d6ecff 84%
-  );
-  --wall-sun-opacity: 0;
-  --wall-grid-opacity: 0;
-  --wall-stars-opacity: 0;
-  --hill-back-top: #6ab52f;
-  --hill-back-bot: #3d821a;
-  --hill-front-top: #82cc2b;
-  --hill-front-bot: #3f8a18;
+  --wall-bliss-opacity: 1;
+  --wall-synth-opacity: 0;
 
   /* Classic crisp retro web paper inside IE6 for dramatic contrast! */
   --doc-bg: #fdfcf7;
@@ -141,8 +131,16 @@ html[data-theme="luna"] {
   --doc-link: #0033cc;
 }
 
-/* Theme 3: CRT Night Shift ('86) — Pure 80s Obsidian & Neon */
+/* Theme 3: Bliss '84 Sunset (80s Outrun Grid + Hills) */
+html[data-theme="bliss84"] {
+  --wall-bliss-opacity: 0;
+  --wall-synth-opacity: 1;
+}
+
+/* Theme 4: CRT Night Shift ('86) — Pure 80s Obsidian & Neon */
 html[data-theme="crt86"] {
+  --wall-bliss-opacity: 0;
+  --wall-synth-opacity: 1;
   --xp-chrome: #232028;
   --xp-chrome-dark: #17151b;
   --xp-chrome-border: #d67fd6;
@@ -197,7 +195,7 @@ body {
   min-height: 100%;
   font-family: var(--font-xp);
   color: var(--doc-paper);
-  background: #0b0d2c;
+  background: #1778d6;
   overflow-x: hidden;
   padding-bottom: calc(var(--taskbar-h) + 18px);
 }
@@ -268,7 +266,7 @@ select:focus-visible {
   transform: translateY(0);
 }
 
-/* ---------- Ambient Wallpaper (Bliss '84 / Luna / CRT '86) ---------- */
+/* ---------- Ambient Wallpaper (Minimalist Bliss / Bliss '84 / CRT '86) ---------- */
 .desktop-wallpaper {
   position: fixed;
   inset: 0;
@@ -277,11 +275,39 @@ select:focus-visible {
   pointer-events: none;
 }
 
+.wallpaper-bliss-img {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  background: #1778d6 url("pics/bliss-minimal.webp") center center / cover no-repeat;
+  opacity: var(--wall-bliss-opacity);
+  transition: opacity 0.35s ease;
+}
+
 .wallpaper-sky {
   position: absolute;
   inset: 0;
   background: var(--wall-sky);
-  transition: background 0.35s ease;
+  opacity: var(--wall-synth-opacity);
+  transition: background 0.35s ease, opacity 0.35s ease;
+}
+
+.wallpaper-stars,
+.wallpaper-sun,
+.wallpaper-grid,
+.wallpaper-hills {
+  transition: opacity 0.35s ease;
+}
+
+html[data-theme="bliss"] .wallpaper-stars,
+html[data-theme="bliss"] .wallpaper-sun,
+html[data-theme="bliss"] .wallpaper-grid,
+html[data-theme="bliss"] .wallpaper-hills,
+html[data-theme="luna"] .wallpaper-stars,
+html[data-theme="luna"] .wallpaper-sun,
+html[data-theme="luna"] .wallpaper-grid,
+html[data-theme="luna"] .wallpaper-hills {
+  opacity: 0;
 }
 
 .wallpaper-stars {
@@ -448,8 +474,9 @@ html.crt-on .crt-overlay {
   text-align: center;
   font-family: var(--font-xp);
   font-size: 11px;
+  font-weight: 700;
   line-height: 1.25;
-  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.95), 0 0 6px rgba(0, 0, 0, 0.8);
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.98), 0 0 6px rgba(0, 0, 0, 0.85), 1px 1px 2px rgba(0, 0, 0, 0.85);
 }
 
 .desktop-icon:hover,
@@ -2195,12 +2222,17 @@ html[data-theme="crt86"] .xp-dialog-fieldset legend {
 .crt-preview-screen {
   width: 100%;
   height: 100%;
-  background: var(--wall-sky);
+  background: #1778d6 url("pics/bliss-minimal.webp") center / cover no-repeat;
   border: 2px inset #555;
   padding: 10px;
   display: flex;
   align-items: center;
   justify-content: center;
+}
+
+html[data-theme="bliss84"] .crt-preview-screen,
+html[data-theme="crt86"] .crt-preview-screen {
+  background: var(--wall-sky);
 }
 
 .crt-preview-win {
