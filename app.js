@@ -631,10 +631,73 @@
     cmdOutput.scrollTop = cmdOutput.scrollHeight;
   };
 
+  const appendNeofetch = () => {
+    if (!cmdOutput) return;
+    const theme = html.dataset.theme || "bliss";
+    const crt = html.classList.contains("crt-on") ? "CRT ON" : "60Hz CRT";
+    const rows = [
+      ["      .---------.      ", { head: "beck@BLISS-XP-84" }],
+      ["    .'           '.    ", { head: "----------------" }],
+      ["   /   .-------.   \\   ", { key: "OS:", val: "Beck OS XP Pro (SP 1984)" }],
+      ["  |   /         \\   |  ", { key: "Host:", val: "Gateway 2000 CowBox DX2" }],
+      ["  |  '           '  |  ", { key: "Kernel:", val: "4.86-kvsc-hxc-generic" }],
+      ["  |                 |  ", { key: "Uptime:", val: "42 yrs, 88 mins" }],
+      ["  |    (o)   (o)    |  ", { key: "Packages:", val: "881 (winamp), 0 (react)" }],
+      ["  |                 |  ", { key: "Shell:", val: "BECK-DOS 6.22 / CMD.EXE" }],
+      ["   \\               /   ", { key: "Display:", val: `1024x768 @ ${crt}` }],
+      ["    '.           .'    ", { key: "DE:", val: `XP Luna (${theme})` }],
+      ["      '---------'      ", { key: "CPU:", val: "Pentium 88.1MHz (1) @ 1.98GHz" }],
+      ["                       ", { key: "GPU:", val: "3dfx Voodoo3 3000 AGP (16MB)" }],
+      ["                       ", { key: "Memory:", val: "48MB / 64MB SDRAM" }],
+      ["                       ", { swatches: ["#0b5ce6", "#007b7a", "#3da64e", "#f59b23", "#ffe066", "#d67fd6", "#4cc9c0", "#faf8f2"] }],
+    ];
+
+    const pre = document.createElement("pre");
+    pre.className = "cmd-neofetch";
+
+    rows.forEach(([art, info], i) => {
+      const artSpan = document.createElement("span");
+      artSpan.className = "nf-art";
+      artSpan.textContent = `${art}  `;
+      pre.appendChild(artSpan);
+
+      if (info.head) {
+        const h = document.createElement("span");
+        h.className = "nf-head";
+        h.textContent = info.head;
+        pre.appendChild(h);
+      } else if (info.key) {
+        const k = document.createElement("span");
+        k.className = "nf-key";
+        k.textContent = `${info.key.padEnd(10, " ")} `;
+        const v = document.createElement("span");
+        v.className = "nf-val";
+        v.textContent = info.val;
+        pre.append(k, v);
+      } else if (info.swatches) {
+        const wrap = document.createElement("span");
+        wrap.className = "nf-swatches";
+        info.swatches.forEach((hex) => {
+          const sq = document.createElement("span");
+          sq.className = "nf-swatch";
+          sq.style.background = hex;
+          wrap.appendChild(sq);
+        });
+        pre.appendChild(wrap);
+      }
+
+      if (i < rows.length - 1) pre.appendChild(document.createTextNode("\n"));
+    });
+
+    cmdOutput.appendChild(pre);
+    cmdOutput.scrollTop = cmdOutput.scrollHeight;
+  };
+
   const COMMANDS = {
     help: () =>
       [
         "AVAILABLE COMMANDS:",
+        "  neofetch    - System specs & upside-down smiley art",
         "  whoami      - About Charles Beck Christensen",
         "  experience  - Career summary (SWE + Audio)",
         "  projects    - List shipped builds & releases",
@@ -672,7 +735,9 @@
     cmdInput.value = "";
 
     const [cmd, arg] = raw.toLowerCase().split(/\s+/);
-    if (cmd === "clear" || cmd === "cls") {
+    if (cmd === "neofetch" || cmd === "fastfetch") {
+      appendNeofetch();
+    } else if (cmd === "clear" || cmd === "cls") {
       cmdOutput.innerHTML = "";
     } else if (cmd === "exit") {
       closeWindow("win-cmd");

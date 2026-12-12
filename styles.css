@@ -2148,6 +2148,7 @@ html[data-theme="crt86"] .exp-badge-live {
 
 /* CMD.EXE 80s CRT Terminal */
 .cmd-window {
+  width: min(620px, calc(100vw - 24px));
   border-color: #1d4fb8;
 }
 
@@ -2158,7 +2159,7 @@ html[data-theme="crt86"] .exp-badge-live {
   font-size: 19px;
   line-height: 1.3;
   padding: 14px;
-  height: 290px;
+  height: 330px;
   overflow-y: auto;
   text-shadow: 0 0 5px rgba(60, 255, 100, 0.35);
 }
@@ -2179,6 +2180,48 @@ html[data-theme="crt86"] .exp-badge-live {
 
 .cmd-line-err {
   color: #ff6b6b;
+}
+
+.cmd-neofetch {
+  margin: 0 0 10px;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  line-height: 1.38;
+  white-space: pre;
+  overflow-x: auto;
+  text-shadow: none;
+}
+
+.nf-art {
+  color: #ffe066;
+  font-weight: 700;
+}
+
+.nf-head {
+  color: #4cc9c0;
+  font-weight: 700;
+}
+
+.nf-key {
+  color: #3cff64;
+  font-weight: 700;
+}
+
+.nf-val {
+  color: #f3f6fa;
+}
+
+.nf-swatches {
+  display: inline-flex;
+  gap: 3px;
+  vertical-align: middle;
+}
+
+.nf-swatch {
+  display: inline-block;
+  width: 12px;
+  height: 10px;
+  border-radius: 1px;
 }
 
 .cmd-input-row {
