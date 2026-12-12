@@ -1,24 +1,25 @@
 # beckchristensen.dev
 
-Personal portfolio website for Charles Beck Christensen — Software Engineer at Cluster Software, audio engineer, and former radio Music Director. Built with vanilla HTML and CSS, zero frameworks, and no build step.
+Personal portfolio website for Charles Beck Christensen — Software Engineer at Cluster Software, live audio engineer, and former radio Music Director. Built with vanilla HTML, CSS, and minimal progressive JavaScript — zero frameworks and no build step.
 
 ## Stack
 
-- HTML5 (semantic landmarks, native `<details>`, Popover API, native `<dialog>` lightbox)
-- CSS3 (design tokens, grid, flexbox, `clamp()` fluid typography, WCAG-checked contrast)
-- Space Mono via Google Fonts
-- WebP-optimized media
-- Netlify (deployment)
+- Semantic HTML5 (ARIA landmarks, Polaris-compliant tabs, Popover API mobile menu, native `<dialog>` lightbox)
+- Self-hosted WOFF2 typography (`Bricolage Grotesque` + `Barlow`) with zero third-party font requests
+- Responsive CSS Grid/Flexbox in an Ice Steel palette with WCAG AAA/AA contrast tokens and `prefers-reduced-motion` support
+- WebP media and dedicated 1200x630 Open Graph preview card
+- Netlify static hosting with security and immutable asset caching headers (`netlify.toml`)
 
 ## Structure
 
 ```
 /
-  index.html        — portfolio markup and minimal dialog/menu behavior
-  styles.css        — design tokens and responsive styles
-  pics/             — optimized project screenshots and personal photos
-  docs/             — resume PDF and the LaTeX source (resume.tex) it compiles from
-  netlify.toml      — Netlify deployment config
+  index.html        — portfolio markup and lightweight tab, nav, and lightbox behavior
+  styles.css        — Ice Steel design tokens and responsive layout
+  assets/fonts/     — self-hosted WOFF2 font files
+  pics/             — project screenshots, personal photos, and OG share card
+  docs/             — resume PDF and LaTeX source (resume.tex)
+  netlify.toml      — Netlify publish path and HTTP security/cache headers
 ```
 
 ## Updating the Resume PDF

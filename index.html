@@ -4,28 +4,27 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="theme-color" content="#121417" />
-  <title>Charles Beck Christensen | Software Engineer</title>
+  <meta name="theme-color" content="#0a0c10" />
+  <title>Beck Christensen — Software Engineer</title>
   <meta name="description"
-    content="Charles Beck Christensen is a Software Engineer at Cluster Software building backend, agent orchestration, and full-stack systems with Go, TypeScript, PostgreSQL, gRPC, and React." />
+    content="Charles Beck Christensen is a Software Engineer at Cluster Software building backend, agent-orchestration, and full-stack systems with Go, TypeScript, PostgreSQL, gRPC, React, and Node.js." />
   <link rel="canonical" href="https://beckchristensen.dev" />
-  <meta property="og:title" content="Charles Beck Christensen — Software Engineer" />
+  <meta property="og:title" content="Beck Christensen — Software Engineer" />
   <meta property="og:description"
-    content="Software Engineer at Cluster Software. Backend, full-stack, and audio engineering work." />
-  <meta property="og:image" content="https://beckchristensen.dev/pics/me.jpg" />
-  <meta property="og:image:width" content="794" />
-  <meta property="og:image:height" content="612" />
+    content="Software Engineer at Cluster Software (a16z-backed). Backend, agent orchestration, full-stack systems, and live audio engineering." />
+  <meta property="og:image" content="https://beckchristensen.dev/pics/og-card.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
   <meta property="og:url" content="https://beckchristensen.dev" />
   <meta property="og:type" content="website" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Charles Beck Christensen — Software Engineer" />
+  <meta name="twitter:title" content="Beck Christensen — Software Engineer" />
   <meta name="twitter:description"
-    content="Software Engineer at Cluster Software. Backend, full-stack, and audio engineering work." />
-  <meta name="twitter:image" content="https://beckchristensen.dev/pics/me.jpg" />
+    content="Software Engineer at Cluster Software (a16z-backed). Backend, agent orchestration, full-stack systems, and live audio engineering." />
+  <meta name="twitter:image" content="https://beckchristensen.dev/pics/og-card.png" />
   <link rel="icon" href="pics/favicon.ico" type="image/x-icon" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="preload" href="assets/fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="assets/fonts/barlow-400-latin.woff2" as="font" type="font/woff2" crossorigin />
   <link href="styles.css" rel="stylesheet" />
 </head>
 
@@ -33,156 +32,254 @@
   <a class="skip-link" href="#main">Skip to content</a>
 
   <svg class="visually-hidden" aria-hidden="true" focusable="false">
-    <symbol id="icon-link" viewBox="0 0 16 16">
-      <path
-        d="M6.354 5.5H4a3 3 0 0 0 0 6h3a3 3 0 0 0 2.83-4H9q-.13 0-.25.031A2 2 0 0 1 7 10.5H4a2 2 0 1 1 0-4h1.535c.218-.376.495-.714.82-1z" />
-      <path
-        d="M9 5.5a3 3 0 0 0-2.83 4h1.098A2 2 0 0 1 9 6.5h3a2 2 0 1 1 0 4h-1.535a4 4 0 0 1-.82 1H12a3 3 0 1 0 0-6z" />
-    </symbol>
-    <symbol id="icon-github" viewBox="0 0 16 16">
-      <path
-        d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8" />
-    </symbol>
     <symbol id="icon-external" viewBox="0 0 16 16">
       <path fill-rule="evenodd"
         d="M8.636 3.5a.5.5 0 0 0-.5-.5H1.5A1.5 1.5 0 0 0 0 4.5v10A1.5 1.5 0 0 0 1.5 16h10a1.5 1.5 0 0 0 1.5-1.5V7.864a.5.5 0 0 0-1 0V14.5a.5.5 0 0 1-.5.5h-10a.5.5 0 0 1-.5-.5v-10a.5.5 0 0 1 .5-.5h6.636a.5.5 0 0 0 .5-.5" />
       <path fill-rule="evenodd"
         d="M16 .5a.5.5 0 0 0-.5-.5h-5a.5.5 0 0 0 0 1h3.793L6.146 9.146a.5.5 0 1 0 .708.708L15 1.707V5.5a.5.5 0 0 0 1 0z" />
     </symbol>
+    <symbol id="icon-github" viewBox="0 0 16 16">
+      <path
+        d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8" />
+    </symbol>
+    <symbol id="icon-mail" viewBox="0 0 16 16">
+      <path
+        d="M0 4a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2zm2-1a1 1 0 0 0-1 1v.217l7 4.2 7-4.2V4a1 1 0 0 0-1-1zm13 2.383-4.708 2.825L15 11.105zm-.034 6.876-5.64-3.471L8 9.583l-1.326-.795-5.64 3.47A1 1 0 0 0 2 13h12a1 1 0 0 0 .966-.741M1 11.105l4.708-2.897L1 5.383z" />
+    </symbol>
+    <symbol id="icon-linkedin" viewBox="0 0 16 16">
+      <path
+        d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854zm4.943 12.248V6.169H2.542v7.225zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248S2.4 3.226 2.4 3.934c0 .694.521 1.248 1.327 1.248zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.401V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.165 1.193v.025h-.016l.016-.025V6.169h-2.4c.03.678 0 7.225 0 7.225z" />
+    </symbol>
+    <symbol id="icon-arrow-down" viewBox="0 0 16 16">
+      <path fill-rule="evenodd"
+        d="M8 2a.5.5 0 0 1 .5.5v9.793l3.146-3.147a.5.5 0 0 1 .708.708l-4 4a.5.5 0 0 1-.708 0l-4-4a.5.5 0 0 1 .708-.708L7.5 12.293V2.5A.5.5 0 0 1 8 2" />
+    </symbol>
+    <symbol id="icon-chevron" viewBox="0 0 16 16">
+      <path fill-rule="evenodd"
+        d="M6.22 3.22a.75.75 0 0 1 1.06 0l4.25 4.25a.75.75 0 0 1 0 1.06l-4.25 4.25a.75.75 0 0 1-1.06-1.06L9.94 8 6.22 4.28a.75.75 0 0 1 0-1.06" />
+    </symbol>
   </svg>
 
   <header class="site-header" aria-label="Primary">
-    <a class="brand" href="#intro" aria-label="Back to top">
-      <span class="brand-icon" aria-hidden="true">
-        <svg width="16" height="16" fill="currentColor" viewBox="0 0 16 16" aria-hidden="true">
-          <path d="M8 1a7 7 0 1 0 0 14A7 7 0 0 0 8 1m0-1a8 8 0 1 1 0 16A8 8 0 0 1 8 0" />
-          <path
-            d="M4.285 6.433a.5.5 0 0 0 .683-.183A3.5 3.5 0 0 1 8 4.5c1.295 0 2.426.703 3.032 1.75a.5.5 0 0 0 .866-.5A4.5 4.5 0 0 0 8 3.5a4.5 4.5 0 0 0-3.898 2.25.5.5 0 0 0 .183.683M7 9.5C7 8.672 6.552 8 6 8s-1 .672-1 1.5.448 1.5 1 1.5 1-.672 1-1.5m4 0c0-.828-.448-1.5-1-1.5s-1 .672-1 1.5.448 1.5 1 1.5 1-.672 1-1.5" />
-        </svg>
-      </span>
-      <span class="brand-text">
-        <span class="brand-name">Charles Beck Christensen</span>
-        <span class="brand-role">Software Engineer</span>
-      </span>
-    </a>
-    <div class="header-menu">
-      <button class="menu-toggle" type="button" popovertarget="menu-panel" aria-label="Navigation menu">
-        <svg width="18" height="18" fill="currentColor" viewBox="0 0 16 16" aria-hidden="true">
-          <path fill-rule="evenodd"
-            d="M4.5 11.5A.5.5 0 0 1 5 11h10a.5.5 0 0 1 0 1H5a.5.5 0 0 1-.5-.5m-2-4A.5.5 0 0 1 3 7h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5m-2-4A.5.5 0 0 1 1 3h10a.5.5 0 0 1 0 1H1a.5.5 0 0 1-.5-.5" />
-        </svg>
-      </button>
-      <div class="menu-panel" id="menu-panel" popover>
-        <nav class="site-nav" aria-label="Site sections">
-          <a href="#experience">Experience</a>
-          <a href="#projects">Projects</a>
-          <a href="#skills">Skills</a>
-          <a href="#education">Education</a>
-          <a href="#contact">Contact</a>
-        </nav>
-        <span class="nav-divider hide-mobile" aria-hidden="true">|</span>
-        <nav class="contact-nav" aria-label="External profiles">
-          <a href="https://github.com/Beck-MN" target="_blank" rel="noopener">GitHub</a>
-          <a href="https://www.linkedin.com/in/charles-beck-christensen/" target="_blank" rel="noopener">LinkedIn</a>
-          <a href="docs/Charles_Beck_Christensen_Resume.pdf" target="_blank" rel="noopener">Resume</a>
-        </nav>
+    <div class="header-inner">
+      <a class="brand" href="#intro" aria-label="Charles Beck Christensen — Back to top">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="18" height="18" fill="currentColor" viewBox="0 0 16 16" aria-hidden="true">
+            <path d="M8 1a7 7 0 1 0 0 14A7 7 0 0 0 8 1m0-1a8 8 0 1 1 0 16A8 8 0 0 1 8 0" />
+            <path
+              d="M4.285 6.433a.5.5 0 0 0 .683-.183A3.5 3.5 0 0 1 8 4.5c1.295 0 2.426.703 3.032 1.75a.5.5 0 0 0 .866-.5A4.5 4.5 0 0 0 8 3.5a4.5 4.5 0 0 0-3.898 2.25.5.5 0 0 0 .183.683M7 9.5C7 8.672 6.552 8 6 8s-1 .672-1 1.5.448 1.5 1 1.5 1-.672 1-1.5m4 0c0-.828-.448-1.5-1-1.5s-1 .672-1 1.5.448 1.5 1 1.5 1-.672 1-1.5" />
+          </svg>
+        </span>
+        <span class="brand-name">CBC</span>
+      </a>
+
+      <div class="header-menu">
+        <button class="menu-toggle" type="button" popovertarget="menu-panel" aria-label="Navigation menu">
+          <svg width="20" height="20" fill="currentColor" viewBox="0 0 16 16" aria-hidden="true">
+            <path fill-rule="evenodd"
+              d="M2.5 12a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5m0-4a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5m0-4a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5" />
+          </svg>
+        </button>
+
+        <div class="menu-panel" id="menu-panel" popover>
+          <nav class="site-nav" aria-label="Site sections">
+            <a href="#experience">Experience</a>
+            <a href="#projects">Projects</a>
+            <a href="#skills">Stack</a>
+            <a href="#education">Education</a>
+            <a href="#contact">Contact</a>
+          </nav>
+          <span class="nav-sep hide-mobile" aria-hidden="true"></span>
+          <nav class="ext-nav" aria-label="External profiles and resume">
+            <a href="https://github.com/Beck-MN" target="_blank" rel="noopener">GitHub</a>
+            <a href="https://www.linkedin.com/in/charles-beck-christensen/" target="_blank" rel="noopener">LinkedIn</a>
+            <a class="nav-resume" href="docs/Charles_Beck_Christensen_Resume.pdf" target="_blank" rel="noopener">
+              Resume
+              <svg aria-hidden="true" width="12" height="12" fill="currentColor">
+                <use href="#icon-external" />
+              </svg>
+            </a>
+          </nav>
+        </div>
       </div>
     </div>
   </header>
 
   <main id="main">
-    <section class="hero section" id="intro" aria-labelledby="intro-title">
-      <p class="eyebrow">Cluster Software &middot; Minneapolis, MN - New York, NY</p>
+    <section class="section hero" id="intro" aria-labelledby="intro-title">
+      <div class="hero-grid">
+        <div class="hero-copy-col">
+          <div>
+            <h1 id="intro-title">Beck Christensen</h1>
+            <p class="hero-role">Software Engineer at Cluster Software</p>
+            <p class="hero-loc">Minneapolis, MN - New York, NY</p>
+          </div>
 
-      <div class="hero-layout">
-        <div class="hero-intro">
-          <p class="intro-label">Welcome in! :D</p>
-          <h1 id="intro-title">
-            Beck Christensen<br />
-            <span class="punct" aria-hidden="true">/</span>
-            Software Engineer
-          </h1>
-          <p class="hero-copy">
-            Hey! I'm Charles &ldquo;Beck&rdquo; Christensen, a software engineer at
-            <a href="https://getcluster.ai" target="_blank" rel="noopener">Cluster Software</a>
-            and a Software Engineering graduate from
+          <p class="hero-bio">
+            I'm Charles Beck Christensen, a Software Engineer at
+            <a href="https://getcluster.ai" target="_blank" rel="noopener">Cluster Software</a> (a16z-backed) and a
+            Software Engineering graduate from
             <a href="https://www.stcloudstate.edu" target="_blank" rel="noopener">St. Cloud State University</a>.
-            I build backend, agent-orchestration, and full-stack systems with Go, TypeScript, PostgreSQL, gRPC,
-            React, and Node.js; outside of code, I engineer live audio, broadcast video, and music
-            post-production.
+            I build backend infrastructure, AI-agent orchestration, and full-stack applications. Outside code, I mix
+            live audio, direct multi-camera livestreams, and master studio recordings.
           </p>
-          <div class="hero-actions" aria-label="Primary actions">
-            <a class="button button-primary" href="docs/Charles_Beck_Christensen_Resume.pdf" target="_blank"
-              rel="noopener">
-              View resume (PDF)
+
+          <div class="hero-stack">
+            <span class="hero-stack-label">Core Stack</span>
+            <span>Go &middot; TypeScript &middot; PostgreSQL &middot; gRPC &middot; React &middot; Node.js</span>
+          </div>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="docs/Charles_Beck_Christensen_Resume.pdf" target="_blank" rel="noopener">
+              Resume (PDF)
               <svg aria-hidden="true" width="14" height="14" fill="currentColor">
                 <use href="#icon-external" />
               </svg>
             </a>
-            <a class="button" href="#projects">
-              View projects
-              <svg aria-hidden="true" width="14" height="14" fill="currentColor" viewBox="0 0 16 16">
-                <path fill-rule="evenodd"
-                  d="M1.646 6.646a.5.5 0 0 1 .708 0L8 12.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708" />
-                <path fill-rule="evenodd"
-                  d="M1.646 2.646a.5.5 0 0 1 .708 0L8 8.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708" />
+            <a class="btn btn-secondary" href="#projects">
+              Selected projects
+              <svg aria-hidden="true" width="14" height="14" fill="currentColor">
+                <use href="#icon-arrow-down" />
               </svg>
             </a>
           </div>
         </div>
-        <figure class="hero-portrait">
-          <img src="pics/me.jpg" alt="Charles Beck Christensen at the KVSC 88.1 FM audio board" width="794" height="612"
-            fetchpriority="high" decoding="async" />
-        </figure>
+
+        <div class="hero-board">
+          <div class="patch-panel" aria-label="Career routing overview">
+            <div class="patch-head">
+              <span>Signal Routing</span>
+              <span>4 Active &amp; Past Lanes</span>
+            </div>
+            <ul class="patch-list">
+              <li class="patch-row">
+                <a class="patch-link" href="#experience" data-open-tab="tab-swe">
+                  <span class="patch-num">01</span>
+                  <span class="patch-name">Cluster Software</span>
+                  <span class="patch-rail" aria-hidden="true">
+                    <span class="patch-rail-line"></span>
+                    <span class="patch-rail-node"></span>
+                  </span>
+                  <span class="patch-state patch-state-live">Live</span>
+                </a>
+              </li>
+              <li class="patch-row">
+                <a class="patch-link" href="#experience" data-open-tab="tab-swe">
+                  <span class="patch-num">02</span>
+                  <span class="patch-name">refine. (SWE Intern)</span>
+                  <span class="patch-rail patch-rail-past" aria-hidden="true">
+                    <span class="patch-rail-line"></span>
+                    <svg class="patch-rail-tick" viewBox="0 0 7 12">
+                      <line x1="1" y1="11" x2="6" y2="1" stroke="currentColor" stroke-width="1.5" />
+                    </svg>
+                    <span class="patch-rail-line"></span>
+                    <span class="patch-rail-node"></span>
+                  </span>
+                  <span class="patch-state">2025</span>
+                </a>
+              </li>
+              <li class="patch-row">
+                <a class="patch-link" href="#education">
+                  <span class="patch-num">03</span>
+                  <span class="patch-name">SCSU &middot; B.S.E.</span>
+                  <span class="patch-rail patch-rail-past" aria-hidden="true">
+                    <span class="patch-rail-line"></span>
+                    <svg class="patch-rail-tick" viewBox="0 0 7 12">
+                      <line x1="1" y1="11" x2="6" y2="1" stroke="currentColor" stroke-width="1.5" />
+                    </svg>
+                    <span class="patch-rail-line"></span>
+                    <span class="patch-rail-node"></span>
+                  </span>
+                  <span class="patch-state">2026</span>
+                </a>
+              </li>
+              <li class="patch-row">
+                <a class="patch-link" href="#experience" data-open-tab="tab-audio">
+                  <span class="patch-num">04</span>
+                  <span class="patch-name">Audio &amp; Broadcast</span>
+                  <span class="patch-rail" aria-hidden="true">
+                    <span class="patch-rail-line"></span>
+                    <span class="patch-rail-node"></span>
+                  </span>
+                  <span class="patch-state patch-state-live">Live</span>
+                </a>
+              </li>
+            </ul>
+          </div>
+
+          <figure class="portrait-frame">
+            <img src="pics/me.jpg" alt="Charles Beck Christensen in the Monday Night Live studio" width="794"
+              height="612" fetchpriority="high" />
+            <figcaption class="portrait-caption">
+              <strong>Monday Night Live Studio</strong>
+              <span>KVSC 88.1 FM</span>
+            </figcaption>
+          </figure>
+        </div>
       </div>
     </section>
 
     <section class="section" id="experience" aria-labelledby="experience-title">
-      <div class="section-heading">
-        <p class="section-kicker">Experience</p>
-        <h2 id="experience-title">Software, audio, and live production</h2>
+      <div class="section-header">
+        <h2 id="experience-title">Experience</h2>
+        <span class="section-note">2024 &ndash; Present</span>
       </div>
 
-      <div class="experience-tabs" role="tablist" aria-label="Experience categories">
-        <button class="experience-tab" type="button" role="tab" id="tab-swe" aria-selected="true"
-          aria-controls="panel-swe">Software Engineering</button>
-        <button class="experience-tab" type="button" role="tab" id="tab-audio" aria-selected="false"
-          aria-controls="panel-audio" tabindex="-1">Audio &amp; Live</button>
+      <div class="bus-tabs" role="tablist" aria-label="Experience categories">
+        <button class="bus-tab" type="button" role="tab" id="tab-swe" aria-selected="true" aria-controls="panel-swe">
+          Software Engineering <span class="tab-count">(2)</span>
+        </button>
+        <button class="bus-tab" type="button" role="tab" id="tab-audio" aria-selected="false"
+          aria-controls="panel-audio" tabindex="-1">
+          Audio &amp; Live <span class="tab-count">(4)</span>
+        </button>
       </div>
 
       <div class="timeline" id="panel-swe" role="tabpanel" aria-labelledby="tab-swe" tabindex="0">
-        <article class="timeline-item">
-          <div class="timeline-date">Sep 2026 &ndash; Present</div>
-          <div>
+        <article class="lane-entry">
+          <div class="lane-meta">
+            <span class="lane-date">Sep 2026 &ndash; Present</span>
+            <span class="lane-loc">New York, NY (Remote)</span>
+          </div>
+          <div class="lane-body">
             <h3>
               Software Engineer @
-              <a href="https://getcluster.ai" target="_blank" rel="noopener">Cluster Software</a>
+              <a href="https://getcluster.ai" target="_blank" rel="noopener">
+                Cluster Software
+                <svg aria-hidden="true" width="13" height="13" fill="currentColor">
+                  <use href="#icon-external" />
+                </svg>
+              </a>
             </h3>
-            <p class="role">Software Engineer (Dec 2026 &ndash; Present) &middot; Software Engineer Intern (Sep &ndash;
-              Dec 2026) &middot; New York, NY (Remote)</p>
-            <ul>
-              <li>Converted from intern to full-time Software Engineer at an a16z-backed startup building next-generation
-                sales automation software.</li>
+            <p class="lane-sub">Full-time (Dec 2026 &ndash; Present) &middot; Intern (Sep &ndash; Dec 2026) &middot;
+              a16z-backed startup</p>
+            <ul class="lane-bullets">
               <li>Build and maintain platform integrations connecting AI agents to 50+ go-to-market data sources
                 (LinkedIn, Apollo, Crunchbase, HubSpot, and more) for automated prospecting, enrichment, and outreach.
               </li>
               <li>Engineer core backend infrastructure supporting agent orchestration and reliable third-party data
                 workflows.</li>
+              <li>Converted from intern to full-time Software Engineer building production sales automation software.
+              </li>
             </ul>
           </div>
         </article>
 
-        <article class="timeline-item">
-          <div class="timeline-date">Jun 2025 &ndash; Aug 2025</div>
-          <div>
+        <article class="lane-entry">
+          <div class="lane-meta">
+            <span class="lane-date">Jun 2025 &ndash; Aug 2025</span>
+            <span class="lane-loc">New York, NY (Remote)</span>
+          </div>
+          <div class="lane-body">
             <h3>Software Engineer Intern @ refine.</h3>
-            <p class="role">Refine Technology, Inc. &middot; New York, NY (Remote)</p>
-            <ul>
+            <p class="lane-sub">Refine Technology, Inc.</p>
+            <p class="lane-stack">Go &middot; PostgreSQL &middot; gRPC &middot; React &middot; TailwindCSS</p>
+            <ul class="lane-bullets">
               <li>Built backend services and internal APIs in Go, PostgreSQL, and gRPC for an AI-powered search
                 platform.</li>
-              <li>Developed and maintained frontend components with React and TailwindCSS, shipping production features
-                across agile sprint cycles and peer code reviews.</li>
-              <li>Built and deployed an internal developer tool to accelerate team workflows with LLMs.</li>
+              <li>Developed and shipped frontend components with React and TailwindCSS across agile sprint cycles and
+                peer code reviews.</li>
+              <li>Built and deployed an internal developer tool accelerating team workflows with LLMs.</li>
               <li>Worked across CI/CD pipelines, cloud infrastructure, QA testing, debugging, and API documentation.
               </li>
             </ul>
@@ -191,12 +288,14 @@
       </div>
 
       <div class="timeline" id="panel-audio" role="tabpanel" aria-labelledby="tab-audio" tabindex="0" hidden>
-        <article class="timeline-item">
-          <div class="timeline-date">Aug 2026 &ndash; Present</div>
-          <div>
+        <article class="lane-entry">
+          <div class="lane-meta">
+            <span class="lane-date">Aug 2026 &ndash; Present</span>
+            <span class="lane-loc">Minneapolis, MN</span>
+          </div>
+          <div class="lane-body">
             <h3>Audio Visual Technician @ Mount Olivet Lutheran Church</h3>
-            <p class="role">Minneapolis, MN</p>
-            <ul>
+            <ul class="lane-bullets">
               <li>Mix live audio for vocals, instruments, and speakers across weekly services, weddings, and ceremonies,
                 delivering clear, balanced sound for in-person congregants.</li>
               <li>Produce and direct multi-camera livestream broadcasts in real time, managing camera switching,
@@ -205,29 +304,39 @@
           </div>
         </article>
 
-        <article class="timeline-item">
-          <div class="timeline-date">May 2026 &ndash; Present</div>
-          <div>
+        <article class="lane-entry">
+          <div class="lane-meta">
+            <span class="lane-date">May 2026 &ndash; Present</span>
+            <span class="lane-loc">Minneapolis, MN</span>
+          </div>
+          <div class="lane-body">
             <h3>Event Operations Staff @ First Avenue &amp; 7th St Entry</h3>
-            <p class="role">Minneapolis, MN</p>
-            <ul>
+            <ul class="lane-bullets">
               <li>Support live concert operations across First Avenue Mainroom, 7th St. Entry, Turf Club, Fine Line,
                 Palace Theatre, and Fitzgerald Theater.</li>
-              <li>Cross-trained across ticketing, crowd flow, safety enforcement, and de-escalation in a fast-paced,
-                unionized live music environment.</li>
+              <li>Cross-trained across ticketing, crowd flow, safety enforcement, and de-escalation in a unionized live
+                music environment.</li>
             </ul>
           </div>
         </article>
 
-        <article class="timeline-item">
-          <div class="timeline-date">May 2024 &ndash; Aug 2026</div>
-          <div>
+        <article class="lane-entry">
+          <div class="lane-meta">
+            <span class="lane-date">May 2024 &ndash; Aug 2026</span>
+            <span class="lane-loc">St. Cloud, MN</span>
+          </div>
+          <div class="lane-body">
             <h3>
               Music Director, Audio Engineer &amp; Host @
-              <a href="https://kvsc.org" target="_blank" rel="noopener">KVSC 88.1 FM</a>
+              <a href="https://kvsc.org" target="_blank" rel="noopener">
+                KVSC 88.1 FM
+                <svg aria-hidden="true" width="13" height="13" fill="currentColor">
+                  <use href="#icon-external" />
+                </svg>
+              </a>
             </h3>
-            <p class="role">Your Sound Alternative &middot; St. Cloud, MN</p>
-            <ul>
+            <p class="lane-sub">Your Sound Alternative</p>
+            <ul class="lane-bullets">
               <li><strong>Music Director (May 2024 &ndash; Aug 2026):</strong> Reviewed incoming releases, coordinated
                 with record labels, managed station rotation and KVEX 97.5 FM (HD2) programming, delegated department
                 tasks, and maintained catalog metadata in MusicMaster.</li>
@@ -245,15 +354,47 @@
                   specialty shows</a>.
               </li>
             </ul>
+
+            <div class="audio-release">
+              <div class="audio-release-copy">
+                <p class="audio-release-title">Monday Night Live Season 34 CD (2025)</p>
+                <p>Primary mixing and mastering engineer in Pro Tools and Adobe Audition, plus live on-air console
+                  operation for KVSC's live studio band tapings.</p>
+                <div class="project-links">
+                  <a class="inline-action" href="https://kvsc.bandcamp.com/album/monday-night-live-season-34"
+                    target="_blank" rel="noopener">
+                    Listen on Bandcamp
+                    <svg aria-hidden="true" width="13" height="13" fill="currentColor">
+                      <use href="#icon-external" />
+                    </svg>
+                  </a>
+                </div>
+              </div>
+              <figure class="media-card">
+                <button type="button" class="media-trigger" data-full="pics/mnl_stu.webp"
+                  data-caption="Pro Tools mixing and mastering session for Monday Night Live Season 34"
+                  aria-label="Enlarge image: Pro Tools mixing and mastering session">
+                  <img src="pics/mnl_stu.webp" alt="Studio mixing console and Pro Tools mastering monitors" width="1400"
+                    height="1394" loading="lazy" decoding="async" />
+                </button>
+                <figcaption class="media-caption">
+                  <span>Pro Tools &amp; Avantis</span>
+                  <span class="media-zoom-hint">Zoom</span>
+                </figcaption>
+              </figure>
+            </div>
           </div>
         </article>
 
-        <article class="timeline-item">
-          <div class="timeline-date">Oct 2024 &ndash; Feb 2026</div>
-          <div>
+        <article class="lane-entry">
+          <div class="lane-meta">
+            <span class="lane-date">Oct 2024 &ndash; Feb 2026</span>
+            <span class="lane-loc">St. Cloud, MN</span>
+          </div>
+          <div class="lane-body">
             <h3>Video Production Assistant @ St. Cloud State University</h3>
-            <p class="role">Herb Brooks National Hockey Center &middot; St. Cloud, MN</p>
-            <ul>
+            <p class="lane-sub">Herb Brooks National Hockey Center</p>
+            <ul class="lane-bullets">
               <li>Operated replay and robotic camera systems and produced game melts for live streams and broadcasts of
                 SCSU men's and women's hockey games.</li>
             </ul>
@@ -263,289 +404,227 @@
     </section>
 
     <section class="section" id="projects" aria-labelledby="projects-title">
-      <div class="section-heading">
-        <p class="section-kicker">Projects</p>
-        <h2 id="projects-title">Selected projects</h2>
+      <div class="section-header">
+        <h2 id="projects-title">Selected Projects</h2>
+        <span class="section-note">4 Shipped Builds</span>
       </div>
 
-      <article class="project project-featured" aria-labelledby="peak-title">
-        <div class="project-index">01</div>
-        <div class="project-content">
-          <div class="project-body">
-            <div class="project-meta">
+      <div class="project-list">
+        <article class="project-row" aria-labelledby="peak-title">
+          <div class="project-info">
+            <h3 id="peak-title">PEAK Health Nepal Web Platform</h3>
+            <div class="project-top">
               <span>Fall 2025 &ndash; Spring 2026</span>
-              <span><i>React, PostgreSQL, Node.js</i></span>
+              <span class="project-stack">React &middot; PostgreSQL &middot; Node.js</span>
             </div>
-            <h3 id="peak-title">PEAK Health Nepal Web Platform &mdash; Senior Project</h3>
-            <p>
+            <p class="project-desc">
               Built for my Software Engineering senior capstone to expand access to critical-care resources in
-              underserved regions. I helped design and implement the React frontend, Node.js API, PostgreSQL schema,
-              and administrative tools so staff can manage educational content and oversee donations from one system.
+              underserved regions. Helped design and implement the React frontend, Node.js API, PostgreSQL schema, and
+              admin tools so staff manage educational content and donations from one system.
             </p>
-            <details>
-              <summary>Read project context</summary>
+            <details class="project-details">
+              <summary>
+                <svg class="summary-chevron" aria-hidden="true" width="14" height="14" fill="currentColor">
+                  <use href="#icon-chevron" />
+                </svg>
+                Project context
+              </summary>
               <p>
                 A full-stack web platform for an ICU unit in Nepal supporting fundraising, medical education, and staff
-                administration. Donors can contribute directly to critical care services while nurses access structured
+                administration. Donors contribute directly to critical care services while nurses access structured
                 training materials and clinical resources.
               </p>
             </details>
             <div class="project-links">
-              <a href="https://peakhealthnepal.org" target="_blank" rel="noopener"
+              <a class="inline-action" href="https://peakhealthnepal.org" target="_blank" rel="noopener"
                 aria-label="PEAK Health Nepal live site">
-                <svg aria-hidden="true" width="16" height="16" fill="currentColor">
-                  <use href="#icon-link" />
-                </svg>
                 Live site
+                <svg aria-hidden="true" width="13" height="13" fill="currentColor">
+                  <use href="#icon-external" />
+                </svg>
               </a>
             </div>
           </div>
-          <div class="project-media" aria-label="PEAK Health Nepal screenshots">
-            <figure>
-              <button type="button" class="media-trigger" data-full="pics/peak_homepage.webp"
-                data-caption="Homepage of the PEAK Health Nepal website"
-                aria-label="Enlarge screenshot: Homepage of the PEAK Health Nepal website">
-                <img src="pics/peak_homepage.webp" alt="PEAK Health Nepal homepage" width="1400" height="689"
-                  loading="lazy" decoding="async" />
-              </button>
-              <figcaption>Homepage of the PEAK Health Nepal website</figcaption>
-            </figure>
-            <figure>
-              <button type="button" class="media-trigger" data-full="pics/peak_donation_page.webp"
-                data-caption="PEAK Health Nepal donation page"
-                aria-label="Enlarge screenshot: PEAK Health Nepal donation page">
-                <img src="pics/peak_donation_page.webp" alt="PEAK Health Nepal donation page" width="1400" height="633"
-                  loading="lazy" decoding="async" />
-              </button>
-              <figcaption>PEAK Health Nepal donation page</figcaption>
-            </figure>
-          </div>
-        </div>
-      </article>
 
-      <article class="project" aria-labelledby="journal-title">
-        <div class="project-index">02</div>
-        <div class="project-content">
-          <div class="project-meta">
-            <span>Summer 2025</span>
-            <span><i>React, Node.js, MongoDB, Netlify, Render</i></span>
-          </div>
-          <h3 id="journal-title">Long Distance Thought Journal</h3>
-          <p>
-            A daily thought and mood portal for long-distance couples built with React and Node.js. Stores entries,
-            mood states, and priority levels in MongoDB Atlas, deployed across Netlify (frontend) and Render (API).
-          </p>
-          <div class="project-links">
-            <a href="https://janehasacomplaint.com" target="_blank" rel="noopener"
-              aria-label="Long Distance Thought Journal live site">
-              <svg aria-hidden="true" width="16" height="16" fill="currentColor">
-                <use href="#icon-link" />
-              </svg>
-              Live site
-            </a>
-            <a href="https://github.com/Beck-MN/Complaint-Portal" target="_blank" rel="noopener"
-              aria-label="Long Distance Thought Journal repository">
-              <svg aria-hidden="true" width="16" height="16" fill="currentColor">
-                <use href="#icon-github" />
-              </svg>
-              Repository
-            </a>
-          </div>
-          <div class="project-media" aria-label="Long Distance Thought Journal screenshots">
-            <figure>
-              <button type="button" class="media-trigger" data-full="pics/portal.webp"
-                data-caption="Daily thought and mood entry interface"
-                aria-label="Enlarge screenshot: Daily thought and mood entry interface">
-                <img src="pics/portal.webp" alt="The thought portal interface for logging moods and notes" width="1400"
-                  height="985" loading="lazy" decoding="async" />
-              </button>
-              <figcaption>Daily thought and mood entry interface</figcaption>
-            </figure>
-            <figure>
-              <button type="button" class="media-trigger" data-full="pics/portal_db.webp"
-                data-caption="MongoDB Atlas cluster behind the app"
-                aria-label="Enlarge screenshot: MongoDB Atlas cluster behind the app">
-                <img src="pics/portal_db.webp" alt="MongoDB Atlas cluster powering the thought portal" width="1400"
-                  height="426" loading="lazy" decoding="async" />
-              </button>
-              <figcaption>MongoDB Atlas cluster behind the app</figcaption>
-            </figure>
-          </div>
-        </div>
-      </article>
+          <figure class="media-card">
+            <button type="button" class="media-trigger" data-full="pics/peak_homepage.webp"
+              data-caption="PEAK Health Nepal web platform homepage"
+              aria-label="Enlarge screenshot: PEAK Health Nepal web platform homepage">
+              <img src="pics/peak_homepage.webp" alt="PEAK Health Nepal homepage" width="1400" height="689" />
+            </button>
+            <figcaption class="media-caption">
+              <span>peakhealthnepal.org &middot; Capstone</span>
+              <span class="media-zoom-hint">Zoom</span>
+            </figcaption>
+          </figure>
+        </article>
 
-      <article class="project" aria-labelledby="farlands-title">
-        <div class="project-index">03</div>
-        <div class="project-content">
-          <div class="project-meta">
-            <span>Fall 2024</span>
-            <span><i>PHP, MySQL, HTML, CSS</i></span>
+        <article class="project-row" aria-labelledby="journal-title">
+          <div class="project-info">
+            <h3 id="journal-title">Long Distance Thought Journal</h3>
+            <div class="project-top">
+              <span>Summer 2025</span>
+              <span class="project-stack">React &middot; Node.js &middot; MongoDB &middot; Netlify &middot;
+                Render</span>
+            </div>
+            <p class="project-desc">
+              A daily thought and mood portal for long-distance couples built with React and Node.js. Persists entries,
+              mood states, and priority levels in MongoDB Atlas, deployed across Netlify (frontend) and Render (API).
+            </p>
+            <div class="project-links">
+              <a class="inline-action" href="https://janehasacomplaint.com" target="_blank" rel="noopener"
+                aria-label="Long Distance Thought Journal live site">
+                Live site
+                <svg aria-hidden="true" width="13" height="13" fill="currentColor">
+                  <use href="#icon-external" />
+                </svg>
+              </a>
+              <a class="inline-action" href="https://github.com/Beck-MN/Complaint-Portal" target="_blank"
+                rel="noopener" aria-label="Long Distance Thought Journal repository">
+                <svg aria-hidden="true" width="14" height="14" fill="currentColor">
+                  <use href="#icon-github" />
+                </svg>
+                Repository
+                <svg aria-hidden="true" width="12" height="12" fill="currentColor">
+                  <use href="#icon-external" />
+                </svg>
+              </a>
+            </div>
           </div>
-          <h3 id="farlands-title">Minecraft Farlands Speedrun Tracker</h3>
-          <p>
-            A community leaderboard and tracker for Minecraft Farlands speedruns. Contributed database design, schema
-            creation, and progress-tracking features backed by PHP and MySQL.
-          </p>
-          <div class="project-links">
-            <a href="https://farlands.cc" target="_blank" rel="noopener"
-              aria-label="Farlands Speedrun Tracker live site">
-              <svg aria-hidden="true" width="16" height="16" fill="currentColor">
-                <use href="#icon-link" />
-              </svg>
-              Live site
-            </a>
-          </div>
-          <div class="project-media" aria-label="Minecraft Farlands Speedrun Tracker screenshots">
-            <figure>
-              <button type="button" class="media-trigger" data-full="pics/farlands.webp"
-                data-caption="Speedrun progress leaderboard" aria-label="Enlarge screenshot: Speedrun progress leaderboard">
-                <img src="pics/farlands.webp" alt="The Farlands speedrun tracker leaderboard table" width="1400"
-                  height="1031" loading="lazy" decoding="async" />
-              </button>
-              <figcaption>Speedrun progress leaderboard</figcaption>
-            </figure>
-            <figure>
-              <button type="button" class="media-trigger" data-full="pics/farlands_2.webp"
-                data-caption="The Far Lands terrain being tracked"
-                aria-label="Enlarge image: The Far Lands terrain being tracked">
-                <img src="pics/farlands_2.webp" alt="The distorted terrain of the Minecraft Far Lands" width="640"
-                  height="360" loading="lazy" decoding="async" />
-              </button>
-              <figcaption>The Far Lands terrain being tracked</figcaption>
-            </figure>
-          </div>
-        </div>
-      </article>
 
-      <article class="project" aria-labelledby="spotify-title">
-        <div class="project-index">04</div>
-        <div class="project-content">
-          <div class="project-meta">
-            <span>Summer 2024</span>
-            <span><i>Python, Streamlit, Spotify API</i></span>
-          </div>
-          <h3 id="spotify-title">KVSC Spotify Playlist Generator</h3>
-          <p>
-            A Python and Streamlit app that scrapes the weekly KVSC Top 30 NACC chart, automatically generates a
-            Spotify playlist via the Spotify API, and plots an audio-feature correlation matrix (danceability, energy,
-            valence, and more).
-          </p>
-          <div class="project-links">
-            <a href="https://github.com/Beck-MN/KVSC-Spotify-App" target="_blank" rel="noopener"
-              aria-label="KVSC Spotify App repository">
-              <svg aria-hidden="true" width="16" height="16" fill="currentColor">
-                <use href="#icon-github" />
-              </svg>
-              Repository
-            </a>
-          </div>
-          <div class="project-media" aria-label="KVSC Spotify Playlist Generator screenshots">
-            <figure>
-              <button type="button" class="media-trigger" data-full="pics/spotify_app.webp"
-                data-caption="Top 30 playlist generator app" aria-label="Enlarge screenshot: Top 30 playlist generator app">
-                <img src="pics/spotify_app.webp" alt="The playlist generator showing the weekly KVSC Top 30"
-                  width="1400" height="1162" loading="lazy" decoding="async" />
-              </button>
-              <figcaption>Top 30 playlist generator app</figcaption>
-            </figure>
-            <figure>
-              <button type="button" class="media-trigger" data-full="pics/kvsc_top.webp"
-                data-caption="Source Weekly Top 30 chart on KVSC.org"
-                aria-label="Enlarge screenshot: Source Weekly Top 30 chart on KVSC.org">
-                <img src="pics/kvsc_top.webp" alt="The Weekly Top 30 chart on the KVSC website" width="1400"
-                  height="643" loading="lazy" decoding="async" />
-              </button>
-              <figcaption>Source Weekly Top 30 chart on KVSC.org</figcaption>
-            </figure>
-          </div>
-        </div>
-      </article>
+          <figure class="media-card">
+            <button type="button" class="media-trigger" data-full="pics/portal.webp"
+              data-caption="Long Distance Thought Journal entry interface"
+              aria-label="Enlarge screenshot: Long Distance Thought Journal entry interface">
+              <img src="pics/portal.webp" alt="Thought portal interface for logging moods and daily entries"
+                width="1400" height="985" />
+            </button>
+            <figcaption class="media-caption">
+              <span>Thought &amp; Mood Entry UI</span>
+              <span class="media-zoom-hint">Zoom</span>
+            </figcaption>
+          </figure>
+        </article>
 
-      <article class="project" aria-labelledby="mnl-title">
-        <div class="project-index">05</div>
-        <div class="project-content">
-          <div class="project-meta">
-            <span>Summer 2025</span>
-            <span><i>Pro Tools, Adobe Audition, Sound Design</i></span>
+        <article class="project-row" aria-labelledby="farlands-title">
+          <div class="project-info">
+            <h3 id="farlands-title">Minecraft Farlands Speedrun Tracker</h3>
+            <div class="project-top">
+              <span>Fall 2024</span>
+              <span class="project-stack">PHP &middot; MySQL &middot; HTML &middot; CSS</span>
+            </div>
+            <p class="project-desc">
+              A community leaderboard and progress tracker for Minecraft Farlands speedruns. Contributed relational
+              database design, schema creation, and progress-tracking leaderboard features backed by PHP and MySQL.
+            </p>
+            <div class="project-links">
+              <a class="inline-action" href="https://farlands.cc" target="_blank" rel="noopener"
+                aria-label="Minecraft Farlands Speedrun Tracker live site">
+                Live site
+                <svg aria-hidden="true" width="13" height="13" fill="currentColor">
+                  <use href="#icon-external" />
+                </svg>
+              </a>
+            </div>
           </div>
-          <h3 id="mnl-title">Monday Night Live CD 2025</h3>
-          <p>
-            Served as one of the primary mixing and mastering engineers for KVSC's Monday Night Live Season 34
-            compilation, and operated the on-air studio board for the live band tapings.
-          </p>
-          <div class="project-links">
-            <a href="https://kvsc.bandcamp.com/album/monday-night-live-season-34" target="_blank" rel="noopener"
-              aria-label="Monday Night Live CD live release on Bandcamp">
-              <svg aria-hidden="true" width="16" height="16" fill="currentColor">
-                <use href="#icon-link" />
-              </svg>
-              Listen on Bandcamp
-            </a>
+
+          <figure class="media-card">
+            <button type="button" class="media-trigger" data-full="pics/farlands.webp"
+              data-caption="Farlands speedrun progress leaderboard"
+              aria-label="Enlarge screenshot: Farlands speedrun progress leaderboard">
+              <img src="pics/farlands.webp" alt="Farlands speedrun tracker leaderboard table" width="1400" height="1031" />
+            </button>
+            <figcaption class="media-caption">
+              <span>farlands.cc &middot; Leaderboard</span>
+              <span class="media-zoom-hint">Zoom</span>
+            </figcaption>
+          </figure>
+        </article>
+
+        <article class="project-row" aria-labelledby="spotify-title">
+          <div class="project-info">
+            <h3 id="spotify-title">KVSC Spotify Playlist Generator</h3>
+            <div class="project-top">
+              <span>Summer 2024</span>
+              <span class="project-stack">Python &middot; Streamlit &middot; Spotify API</span>
+            </div>
+            <p class="project-desc">
+              A Python and Streamlit app that scrapes the weekly KVSC Top 30 NACC radio chart, generates a Spotify
+              playlist via the Spotify API, and plots an audio-feature correlation matrix (danceability, energy,
+              valence).
+            </p>
+            <div class="project-links">
+              <a class="inline-action" href="https://github.com/Beck-MN/KVSC-Spotify-App" target="_blank"
+                rel="noopener" aria-label="KVSC Spotify Playlist Generator repository">
+                <svg aria-hidden="true" width="14" height="14" fill="currentColor">
+                  <use href="#icon-github" />
+                </svg>
+                Repository
+                <svg aria-hidden="true" width="12" height="12" fill="currentColor">
+                  <use href="#icon-external" />
+                </svg>
+              </a>
+            </div>
           </div>
-          <div class="project-media" aria-label="Monday Night Live CD photos">
-            <figure>
-              <button type="button" class="media-trigger" data-full="pics/mnl_cd.webp"
-                data-caption="Season 34 release artwork" aria-label="Enlarge image: Season 34 release artwork">
-                <img src="pics/mnl_cd.webp" alt="Monday Night Live Season 34 album cover art" width="700" height="700"
-                  loading="lazy" decoding="async" />
-              </button>
-              <figcaption>Season 34 release artwork</figcaption>
-            </figure>
-            <figure>
-              <button type="button" class="media-trigger" data-full="pics/mnl_stu.webp"
-                data-caption="Mixing and mastering the live recordings"
-                aria-label="Enlarge image: Mixing and mastering the live recordings">
-                <img src="pics/mnl_stu.webp" alt="Mixing and mastering session in the studio with Pro Tools open"
-                  width="1400" height="1394" loading="lazy" decoding="async" />
-              </button>
-              <figcaption>Mixing and mastering the live recordings</figcaption>
-            </figure>
-          </div>
-        </div>
-      </article>
+
+          <figure class="media-card">
+            <button type="button" class="media-trigger" data-full="pics/spotify_app.webp"
+              data-caption="KVSC Top 30 Spotify playlist generator app"
+              aria-label="Enlarge screenshot: KVSC Top 30 Spotify playlist generator app">
+              <img src="pics/spotify_app.webp" alt="Playlist generator showing the weekly KVSC Top 30 chart"
+                width="1400" height="1162" />
+            </button>
+            <figcaption class="media-caption">
+              <span>Weekly NACC Chart &rarr; Spotify</span>
+              <span class="media-zoom-hint">Zoom</span>
+            </figcaption>
+          </figure>
+        </article>
+      </div>
     </section>
 
     <section class="section" id="skills" aria-labelledby="skills-title">
-      <div class="section-heading">
-        <p class="section-kicker">Skills</p>
-        <h2 id="skills-title">Tools of the trade</h2>
+      <div class="section-header">
+        <h2 id="skills-title">Technical Stack</h2>
       </div>
+
       <div class="skills-grid">
-        <section class="skill-group" aria-labelledby="languages-title">
+        <section class="skill-col" aria-labelledby="languages-title">
           <h3 id="languages-title">Languages</h3>
           <p>Go, TypeScript, Python, JavaScript, SQL, C++, Java, HTML, CSS</p>
         </section>
-        <section class="skill-group" aria-labelledby="backend-title">
+        <section class="skill-col" aria-labelledby="backend-title">
           <h3 id="backend-title">Backend &amp; Data</h3>
           <p>Node.js, Express, FastAPI, gRPC, PostgreSQL, MongoDB, Redis, ClickHouse, Qdrant, Prisma, Pandas, NumPy</p>
         </section>
-        <section class="skill-group" aria-labelledby="frontend-title">
-          <h3 id="frontend-title">Frontend</h3>
-          <p>React, Next.js, TailwindCSS, Material-UI, Bootstrap</p>
+        <section class="skill-col" aria-labelledby="frontend-title">
+          <h3 id="frontend-title">Frontend &amp; Infra</h3>
+          <p>React, Next.js, TailwindCSS, Material-UI, Bootstrap, Docker, Kubernetes, Git, GitHub, GitLab CI/CD,
+            Vercel, Netlify, Linear</p>
         </section>
-        <section class="skill-group" aria-labelledby="tools-title">
-          <h3 id="tools-title">Infra, Audio &amp; Spoken</h3>
-          <p>Docker, Kubernetes, Git, GitHub, GitLab CI/CD, Vercel, Netlify, Linear, Pro Tools, Adobe Audition,
-            Premiere Pro, MusicMaster &middot; English &amp; French (bilingual)</p>
+        <section class="skill-col" aria-labelledby="audio-title">
+          <h3 id="audio-title">Audio &amp; Spoken</h3>
+          <p>Pro Tools, Adobe Audition, Premiere Pro, MusicMaster &middot; English &amp; French (bilingual)</p>
         </section>
       </div>
     </section>
 
     <section class="section" id="education" aria-labelledby="education-title">
-      <div class="section-heading">
-        <p class="section-kicker">Education</p>
-        <h2 id="education-title">St. Cloud State University</h2>
+      <div class="section-header">
+        <h2 id="education-title">Education</h2>
       </div>
-      <div class="education-layout">
-        <div class="education-summary">
-          <p class="education-degree">B.S.E. in Software Engineering &mdash; Graduated 2026</p>
-          <p class="role">St. Cloud, MN &middot; Prior coursework at Iowa State University (2021&ndash;2022)</p>
+
+      <div class="edu-grid">
+        <div class="edu-school">
+          <h3>St. Cloud State University</h3>
+          <p class="edu-degree">B.S.E. in Software Engineering &mdash; 2026</p>
+          <p class="edu-sub">St. Cloud, MN &middot; Prior coursework: Iowa State University (2021&ndash;2022)</p>
         </div>
-        <div class="education-details">
+
+        <div class="edu-details">
           <p>
-            <strong>Key Courses:</strong> Data Structures, Object-Oriented Programming, Operating Systems, Database
-            Systems, Computer Organization, Software Design, Software Analysis, Software Quality, Software
-            Construction, Software Reverse Engineering, Human-Computer Interaction, and Game Development.
+            <strong>Core Coursework:</strong> Data Structures, Operating Systems, Database Systems, Software Design,
+            Software Quality, Software Reverse Engineering, and Human-Computer Interaction.
           </p>
           <p>
             <strong>Campus Activities:</strong> KVSC 88.1 FM Music Director &amp; Audio Engineer, Video Production
@@ -556,127 +635,119 @@
       </div>
     </section>
 
-    <section class="section" id="notes" aria-labelledby="notes-title">
-      <div class="section-heading">
-        <p class="section-kicker">Outside code</p>
-        <h2 id="notes-title">Life outside the terminal</h2>
+    <section class="section" id="life" aria-labelledby="life-title">
+      <div class="section-header">
+        <h2 id="life-title">Outside Code</h2>
+        <span class="section-note">Minnesota, music, travel</span>
       </div>
-      <ul class="photo-grid">
+
+      <ul class="photo-strip">
         <li>
-          <figure>
+          <figure class="media-card">
             <button type="button" class="media-trigger" data-full="pics/ari_2.webp" data-caption="My cat, Ari."
               aria-label="Enlarge photo: My cat, Ari.">
-              <img src="pics/ari_2.webp" alt="Beck holding his cat Ari under string lights" width="563" height="1000"
-                loading="lazy" decoding="async" />
+              <img src="pics/ari_2.webp" alt="Beck holding his cat Ari under string lights" width="563" height="1000" />
             </button>
-            <figcaption>My cat, Ari.</figcaption>
+            <figcaption class="media-caption"><span>My cat, Ari.</span></figcaption>
           </figure>
         </li>
         <li>
-          <figure>
+          <figure class="media-card">
             <button type="button" class="media-trigger" data-full="pics/fam.webp"
               data-caption="My dad, my sister, and me in France."
               aria-label="Enlarge photo: My dad, my sister, and me in France.">
               <img src="pics/fam.webp" alt="Beck with his dad and sister on a tree-lined path in France" width="1000"
-                height="750" loading="lazy" decoding="async" />
+                height="750" />
             </button>
-            <figcaption>My dad, my sister, and me in France.</figcaption>
+            <figcaption class="media-caption"><span>In France with family</span></figcaption>
           </figure>
         </li>
         <li>
-          <figure>
+          <figure class="media-card">
             <button type="button" class="media-trigger" data-full="pics/wild_game.webp"
-              data-caption="A Wild game with my best friend."
-              aria-label="Enlarge photo: A Wild game with my best friend.">
+              data-caption="A Minnesota Wild game with my best friend."
+              aria-label="Enlarge photo: A Minnesota Wild game with my best friend.">
               <img src="pics/wild_game.webp" alt="Beck and a friend at a Minnesota Wild hockey game" width="750"
-                height="1000" loading="lazy" decoding="async" />
+                height="1000" />
             </button>
-            <figcaption>A Wild game with my best friend.</figcaption>
+            <figcaption class="media-caption"><span>Wild game</span></figcaption>
           </figure>
         </li>
         <li>
-          <figure>
-            <button type="button" class="media-trigger" data-full="pics/bttm.webp"
-              data-caption="The Back to the Movies cast." aria-label="Enlarge photo: The Back to the Movies cast.">
-              <img src="pics/bttm.webp" alt="The Back to the Movies cast in a studio" width="1000" height="750"
-                loading="lazy" decoding="async" />
+          <figure class="media-card">
+            <button type="button" class="media-trigger" data-full="pics/up_north.webp" data-caption="Evenings up north."
+              aria-label="Enlarge photo: Evenings up north.">
+              <img src="pics/up_north.webp" alt="Sunset over a lake seen from a boat up north" width="750" height="1000" />
             </button>
-            <figcaption>The Back to the Movies cast.</figcaption>
-          </figure>
-        </li>
-        <li>
-          <figure>
-            <button type="button" class="media-trigger" data-full="pics/up_north.webp"
-              data-caption="Evenings up north." aria-label="Enlarge photo: Evenings up north.">
-              <img src="pics/up_north.webp" alt="Sunset over a lake seen from a boat up north" width="750"
-                height="1000" loading="lazy" decoding="async" />
-            </button>
-            <figcaption>Evenings up north.</figcaption>
-          </figure>
-        </li>
-        <li>
-          <figure>
-            <button type="button" class="media-trigger" data-full="pics/airplane.webp"
-              data-caption="Always up for traveling." aria-label="Enlarge photo: Always up for traveling.">
-              <img src="pics/airplane.webp" alt="An airplane wing above the clouds" width="750" height="1000"
-                loading="lazy" decoding="async" />
-            </button>
-            <figcaption>Always up for traveling.</figcaption>
+            <figcaption class="media-caption"><span>Evenings up north</span></figcaption>
           </figure>
         </li>
       </ul>
     </section>
 
     <section class="section contact-section" id="contact" aria-labelledby="contact-title">
-      <div class="section-heading">
-        <p class="section-kicker">Contact</p>
-        <h2 id="contact-title">Reach out and tell me about your day</h2>
+      <div class="section-header">
+        <h2 id="contact-title">Contact</h2>
+        <span class="section-note">Always up for a good conversation</span>
       </div>
+
       <div class="contact-grid">
-        <a href="mailto:beck.christensen@gmail.com">
-          <svg aria-hidden="true" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
-            <path
-              d="M0 4a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2zm2-1a1 1 0 0 0-1 1v.217l7 4.2 7-4.2V4a1 1 0 0 0-1-1zm13 2.383-4.708 2.825L15 11.105zm-.034 6.876-5.64-3.471L8 9.583l-1.326-.795-5.64 3.47A1 1 0 0 0 2 13h12a1 1 0 0 0 .966-.741M1 11.105l4.708-2.897L1 5.383z" />
+        <a class="contact-cell" href="mailto:beck.christensen@gmail.com">
+          <svg aria-hidden="true" width="16" height="16" fill="currentColor">
+            <use href="#icon-mail" />
           </svg>
           beck.christensen@gmail.com
         </a>
-        <a href="https://github.com/Beck-MN" target="_blank" rel="noopener">
+        <a class="contact-cell" href="https://github.com/Beck-MN" target="_blank" rel="noopener">
           <svg aria-hidden="true" width="16" height="16" fill="currentColor">
             <use href="#icon-github" />
           </svg>
           GitHub
         </a>
-        <a href="https://www.linkedin.com/in/charles-beck-christensen/" target="_blank" rel="noopener">
-          <svg aria-hidden="true" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
-            <path
-              d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854zm4.943 12.248V6.169H2.542v7.225zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248S2.4 3.226 2.4 3.934c0 .694.521 1.248 1.327 1.248zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.401V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.165 1.193v.025h-.016l.016-.025V6.169h-2.4c.03.678 0 7.225 0 7.225z" />
+        <a class="contact-cell" href="https://www.linkedin.com/in/charles-beck-christensen/" target="_blank"
+          rel="noopener">
+          <svg aria-hidden="true" width="16" height="16" fill="currentColor">
+            <use href="#icon-linkedin" />
           </svg>
           LinkedIn
         </a>
-        <a href="docs/Charles_Beck_Christensen_Resume.pdf" target="_blank" rel="noopener">
+        <a class="contact-cell" href="docs/Charles_Beck_Christensen_Resume.pdf" target="_blank" rel="noopener">
           <svg aria-hidden="true" width="16" height="16" fill="currentColor">
             <use href="#icon-external" />
           </svg>
-          View resume (PDF)
+          Resume (PDF)
         </a>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
-    <p><i>"This must be the place..."</i> &mdash; David Byrne</p>
-    <p><a href="https://youtu.be/jOB3IYBcJEE?si=LBYLgyGTrKcI_44z" target="_blank" rel="noopener">HxC</a></p>
-    <p>CBC &copy; 2026</p>
+    <p>&ldquo;This must be the place...&rdquo; &mdash; David Byrne</p>
+    <div class="footer-links">
+      <a href="https://youtu.be/jOB3IYBcJEE" target="_blank" rel="noopener">
+        Listening: HxC
+        <svg aria-hidden="true" width="12" height="12" fill="currentColor">
+          <use href="#icon-external" />
+        </svg>
+      </a>
+      <span>CBC &copy; 2026</span>
+    </div>
   </footer>
 
-  <dialog class="lightbox" id="lightbox" aria-label="Full-size image preview">
-    <div class="lightbox-frame">
-      <div class="lightbox-bar">
-        <p class="lightbox-caption" id="lightbox-caption"></p>
+  <dialog class="lightbox" id="lightbox" aria-labelledby="lightbox-caption">
+    <div class="lightbox-bar">
+      <p class="lightbox-caption" id="lightbox-caption"></p>
+      <div class="lightbox-controls">
+        <a class="lightbox-open" id="lightbox-open" href="#main" target="_blank" rel="noopener">
+          Full image
+          <svg aria-hidden="true" width="12" height="12" fill="currentColor">
+            <use href="#icon-external" />
+          </svg>
+        </a>
         <button type="button" class="lightbox-close" aria-label="Close image preview">Close</button>
       </div>
-      <img class="lightbox-img" id="lightbox-img" alt="" />
     </div>
+    <div class="lightbox-stage" id="lightbox-stage"></div>
   </dialog>
 
   <script>
@@ -685,27 +756,10 @@
       if (e.target.closest('a')) menuPanel.hidePopover?.();
     });
 
-    const lightbox = document.getElementById('lightbox');
-    const lightboxImg = document.getElementById('lightbox-img');
-    const lightboxCaption = document.getElementById('lightbox-caption');
-
-    document.addEventListener('click', (e) => {
-      const trigger = e.target.closest('.media-trigger');
-      if (!trigger || !lightbox) return;
-      const img = trigger.querySelector('img');
-      lightboxImg.src = trigger.dataset.full || img.src;
-      lightboxImg.alt = img?.alt || '';
-      lightboxCaption.textContent = trigger.dataset.caption || '';
-      lightbox.showModal();
-    });
-
-    lightbox?.querySelector('.lightbox-close')?.addEventListener('click', () => lightbox.close());
-    lightbox?.addEventListener('click', (e) => {
-      if (e.target === lightbox) lightbox.close();
-    });
-
-    const expTabs = [...document.querySelectorAll('.experience-tab')];
+    // Accessible Polaris-compliant Experience tablist
+    const expTabs = [...document.querySelectorAll('.bus-tab')];
     const activateTab = (tab, moveFocus = false) => {
+      if (!tab) return;
       expTabs.forEach((btn) => {
         const active = btn === tab;
         btn.setAttribute('aria-selected', String(active));
@@ -715,6 +769,7 @@
       });
       if (moveFocus) tab.focus();
     };
+
     expTabs.forEach((tab, i) => {
       tab.addEventListener('click', () => activateTab(tab));
       tab.addEventListener('keydown', (e) => {
@@ -733,6 +788,71 @@
         }
       });
     });
+
+    // Allow routing panel links to switch to Audio & Live tab on click
+    document.querySelectorAll('[data-open-tab]').forEach((el) => {
+      el.addEventListener('click', () => {
+        activateTab(document.getElementById(el.dataset.openTab));
+      });
+    });
+
+    // Native dialog lightbox (injects image on open to avoid empty img element)
+    const lightbox = document.getElementById('lightbox');
+    const lightboxStage = document.getElementById('lightbox-stage');
+    const lightboxCaption = document.getElementById('lightbox-caption');
+    const lightboxOpen = document.getElementById('lightbox-open');
+
+    document.addEventListener('click', (e) => {
+      const trigger = e.target.closest('.media-trigger');
+      if (!trigger || !lightbox || !lightboxStage) return;
+      const thumb = trigger.querySelector('img');
+      const src = trigger.dataset.full || thumb?.src;
+      if (!src) return;
+      const img = document.createElement('img');
+      img.src = src;
+      img.alt = thumb?.alt || '';
+      lightboxStage.replaceChildren(img);
+      lightboxCaption.textContent = trigger.dataset.caption || thumb?.alt || '';
+      lightboxOpen.href = src;
+      lightbox.showModal();
+    });
+
+    lightbox?.querySelector('.lightbox-close')?.addEventListener('click', () => lightbox.close());
+    lightbox?.addEventListener('click', (e) => {
+      if (e.target === lightbox) lightbox.close();
+    });
+    lightbox?.addEventListener('close', () => {
+      lightboxStage?.replaceChildren();
+    });
+
+    // Active section indicator in sticky nav
+    const navLinks = [...document.querySelectorAll('.site-nav a[href^="#"]')];
+    const sections = navLinks
+      .map((a) => document.querySelector(a.getAttribute('href')))
+      .filter(Boolean);
+
+    if ('IntersectionObserver' in window && sections.length) {
+      const setCurrent = (id) => {
+        navLinks.forEach((link) => {
+          if (link.getAttribute('href') === `#${id}`) {
+            link.setAttribute('aria-current', 'location');
+          } else {
+            link.removeAttribute('aria-current');
+          }
+        });
+      };
+
+      const observer = new IntersectionObserver(
+        (entries) => {
+          const visible = entries
+            .filter((entry) => entry.isIntersecting)
+            .sort((a, b) => b.intersectionRatio - a.intersectionRatio)[0];
+          if (visible) setCurrent(visible.target.id);
+        },
+        { rootMargin: '-20% 0px -60% 0px', threshold: [0.1, 0.4] }
+      );
+      sections.forEach((section) => observer.observe(section));
+    }
   </script>
 </body>
 
