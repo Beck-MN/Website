@@ -138,7 +138,7 @@ Flat tonal separation via `1px` glacier-blue hairlines (`rgba(108, 182, 255, 0.2
 Soft modern `4px` corners (`--radius`) across buttons, panels, media frames, and badges; `8px` circular open rings on routing terminals; upside-down smiley SVG brand mark in the sticky header.
 
 ## Components
-- **Brand Mark:** Beck's signature upside-down smiley SVG in `#6cb6ff` beside `Beck Christensen` in `Bricolage Grotesque` (rotates 180° on hover).
+- **Brand Mark:** Beck's signature upside-down smiley SVG in `#6cb6ff` beside `CBC` in `Bricolage Grotesque` (rotates 180° on hover).
 - **Primary & Secondary Buttons:** `2.85rem` min-height, `4px` radius, mixed-case `Barlow` 600. Primary fills `#6cb6ff` with `#0a0c10` ink; secondary uses `1px` strong hairline border with `#eef2f8` ink.
 - **Signal Routing Panel:** Cold Glass panel with 4 numbered career lanes (`01–04`), unstretched CSS hairline rails with `/` cross-ticks on past milestones and `8px` open rings, visible on both desktop and mobile, routing directly to Experience/Audio/Education sections and tabs.
 - **Experience Bus Tabs:** Polaris-compliant ARIA `tablist` (`Software Engineering` / `Audio & Live`) with full arrow/Home/End keyboard support and doubled Ice Blue underline on the active tab.

@@ -1,6 +1,6 @@
 # beckchristensen.dev
 
-Personal portfolio website for Charles "Beck" Christensen — Software Engineer at Cluster Software, live audio engineer, and former radio Music Director. Built with vanilla HTML, CSS, and minimal progressive JavaScript — zero frameworks and no build step.
+Personal portfolio website for Charles Beck Christensen — Software Engineer at Cluster Software, live audio engineer, and former radio Music Director. Built with vanilla HTML, CSS, and minimal progressive JavaScript — zero frameworks and no build step.
 
 ## Stack
 
