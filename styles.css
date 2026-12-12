@@ -334,14 +334,23 @@ h3 {
   overflow: visible;
 }
 
-/* ponytail: 4.25rem matches sticky header height; switch to CSS anchor positioning if header changes */
+/* ponytail: 4.5rem clears the sticky header; switch to CSS anchor positioning if header changes */
 .menu-panel:popover-open {
   position: fixed;
-  inset: 4.25rem var(--gutter) auto auto;
+  inset: auto;
+  top: 4.5rem;
+  right: var(--gutter);
+  margin: 0;
+  width: min(16.5rem, calc(100vw - 2rem));
+  height: fit-content;
+  max-height: calc(100dvh - 5.5rem);
+  overflow-y: auto;
   display: grid;
+  grid-auto-rows: max-content;
+  align-content: start;
+  align-items: stretch;
   gap: 0;
-  min-width: min(17.5rem, calc(100vw - 2rem));
-  padding: var(--space-3);
+  padding: var(--space-2) var(--space-3);
   background: var(--surface);
   border: 1px solid var(--line-strong);
   border-radius: var(--radius);
