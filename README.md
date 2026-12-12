@@ -5,8 +5,8 @@ Personal portfolio website for Charles "Beck" Christensen — Software Engineer 
 ## Stack
 
 - Semantic HTML5 (ARIA landmarks, Polaris-compliant tabs, Popover API mobile menu, native `<dialog>` lightbox)
-- Self-hosted WOFF2 typography (`Barlow Condensed` + `Barlow`) with zero third-party font requests
-- Responsive CSS Grid/Flexbox with WCAG AAA/AA contrast tokens and `prefers-reduced-motion` support
+- Self-hosted WOFF2 typography (`Bricolage Grotesque` + `Barlow`) with zero third-party font requests
+- Responsive CSS Grid/Flexbox in an Ice Steel palette with WCAG AAA/AA contrast tokens and `prefers-reduced-motion` support
 - WebP media and dedicated 1200x630 Open Graph preview card
 - Netlify static hosting with security and immutable asset caching headers (`netlify.toml`)
 
@@ -15,7 +15,7 @@ Personal portfolio website for Charles "Beck" Christensen — Software Engineer 
 ```
 /
   index.html        — portfolio markup and lightweight tab, nav, and lightbox behavior
-  styles.css        — black-glass & signal-amber design tokens and responsive layout
+  styles.css        — Ice Steel design tokens and responsive layout
   assets/fonts/     — self-hosted WOFF2 font files
   pics/             — project screenshots, personal photos, and OG share card
   docs/             — resume PDF and LaTeX source (resume.tex)
